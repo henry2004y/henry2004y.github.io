@@ -1,1 +1,254 @@
-/* css styles */
+/* Custom site polish using theme-defined CSS variables */
+
+/* Typography & general rhythm */
+body {
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, .h1, .h2, .h3, .h4 {
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+main h2 {
+  margin-top: 2rem;
+  margin-bottom: 0.85rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--site-border);
+}
+
+main h3 {
+  margin-top: 1.5rem;
+  margin-bottom: 0.65rem;
+}
+
+main a:not(.btn):not(.nav-link):not(.navbar-brand):not(.about-link):not(.listing-category):not(.page-link) {
+  text-decoration: none;
+}
+
+main a:not(.btn):not(.nav-link):not(.navbar-brand):not(.about-link):not(.listing-category):not(.page-link):hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Navbar */
+.navbar {
+  border-bottom: 1px solid var(--site-border);
+}
+
+.navbar-brand {
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.navbar-nav .nav-link {
+  border-radius: 6px;
+  transition: color 0.15s ease, background-color 0.15s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  background-color: var(--site-accent-soft);
+}
+
+/* Title banner */
+.quarto-title-banner {
+  background-color: var(--site-surface-alt);
+  border-bottom: 1px solid var(--site-border);
+  padding-top: 2.25rem;
+  padding-bottom: 2rem;
+  margin-bottom: 1.75rem;
+}
+
+.quarto-title-banner .title {
+  margin-bottom: 0.4rem;
+}
+
+.quarto-title-banner .subtitle {
+  color: var(--site-muted);
+  font-size: 1.05rem;
+  margin-top: 0.35rem;
+}
+
+/* Blog post listing cards */
+.quarto-listing-default .quarto-post {
+  background-color: var(--site-surface);
+  border: 1px solid var(--site-border);
+  border-radius: 10px;
+  padding: 1.2rem 1.35rem;
+  margin-bottom: 1rem;
+  box-shadow: var(--site-shadow);
+  transition: border-color 0.18s ease, background-color 0.18s ease, transform 0.18s ease;
+}
+
+.quarto-listing-default .quarto-post:hover {
+  border-color: var(--site-accent);
+  background-color: var(--site-surface-hover);
+  transform: translateY(-1px);
+}
+
+.quarto-listing-default .quarto-post .listing-title {
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+}
+
+.quarto-listing-default .quarto-post .listing-description,
+.quarto-listing-default .quarto-post .listing-subtitle {
+  color: var(--site-muted);
+}
+
+.quarto-listing-default .quarto-post .metadata {
+  color: var(--site-muted);
+  font-size: 0.9rem;
+}
+
+.quarto-listing-default .quarto-post .thumbnail img {
+  border-radius: 8px;
+}
+
+.listing-category {
+  border-radius: 999px !important;
+  border: 1px solid var(--site-border) !important;
+  background-color: var(--site-surface-alt) !important;
+  color: var(--site-muted) !important;
+  font-size: 0.78rem !important;
+  padding: 0.15rem 0.6rem !important;
+  transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+}
+
+.listing-category:hover,
+.quarto-listing-category .category.active {
+  border-color: var(--site-accent) !important;
+  background-color: var(--site-accent-soft) !important;
+  color: var(--site-accent) !important;
+}
+
+/* Links page card-list styling */
+.link-section ul {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 0.75rem;
+  margin-bottom: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.link-section li {
+  background-color: var(--site-surface);
+  border: 1px solid var(--site-border);
+  border-radius: 10px;
+  padding: 0.85rem 1.15rem;
+  box-shadow: var(--site-shadow);
+  transition: border-color 0.15s ease, background-color 0.15s ease, transform 0.15s ease;
+}
+
+.link-section li:hover {
+  border-color: var(--site-accent);
+  background-color: var(--site-surface-hover);
+  transform: translateY(-1px);
+}
+
+.link-section li p {
+  margin-bottom: 0;
+}
+
+.link-section li a:first-child {
+  font-weight: 600;
+}
+
+/* About page (Jolla template) */
+.quarto-about-jolla .about-image {
+  border: 3px solid var(--site-border);
+  box-shadow: var(--site-shadow);
+}
+
+.quarto-about-jolla .about-links {
+  gap: 0.55rem;
+}
+
+.quarto-about-jolla .about-link {
+  border-radius: 999px;
+  border: 1px solid var(--site-border);
+  background-color: var(--site-surface);
+  padding: 0.35rem 0.85rem;
+  transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+}
+
+.quarto-about-jolla .about-link:hover {
+  border-color: var(--site-accent);
+  background-color: var(--site-accent-soft);
+}
+
+.quarto-about-jolla .about-contents {
+  max-width: 720px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
+
+.quarto-about-jolla .about-contents blockquote {
+  background-color: var(--site-surface-alt);
+  border-left: 3px solid var(--site-accent);
+  border-radius: 0 8px 8px 0;
+  padding: 0.9rem 1.2rem;
+  margin: 1.25rem 0;
+}
+
+/* Publications bibliography */
+#refs .csl-entry {
+  padding: 0.65rem 0 0.65rem 1rem;
+  margin-bottom: 0.75rem;
+  border-left: 2px solid var(--site-border);
+  transition: border-color 0.15s ease;
+}
+
+#refs .csl-entry:hover {
+  border-left-color: var(--site-accent);
+}
+
+/* Article body elements */
+main blockquote {
+  border-left: 3px solid var(--site-accent);
+  background-color: var(--site-surface-alt);
+  padding: 0.75rem 1.1rem;
+  border-radius: 0 8px 8px 0;
+}
+
+main img {
+  border-radius: 6px;
+}
+
+main table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 1.25rem 0;
+}
+
+main table th,
+main table td {
+  border-bottom: 1px solid var(--site-border);
+  padding: 0.55rem 0.75rem;
+}
+
+main pre,
+div.sourceCode {
+  border-radius: 8px;
+  border: 1px solid var(--site-border);
+}
+
+/* Footer */
+.nav-footer {
+  border-top: 1px solid var(--site-border);
+  font-size: 0.92rem;
+}
+
+@media (max-width: 767.98px) {
+  .quarto-listing-default .quarto-post {
+    padding: 1rem;
+  }
+
+  .link-section li {
+    padding: 0.75rem 0.95rem;
+  }
+}

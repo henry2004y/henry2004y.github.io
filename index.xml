@@ -1,0 +1,1962 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>景田日志</title>
+<link>https://henry2004y.github.io/</link>
+<atom:link href="https://henry2004y.github.io/index.xml" rel="self" type="application/rss+xml"/>
+<description>Hongyang Zhou&#39;s personal blog on space physics, scientific computing, Julia, and life.</description>
+<generator>quarto-1.11.9</generator>
+<lastBuildDate>Tue, 06 Jan 2026 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>圣地亚哥杂记</title>
+  <dc:creator>Hongyang Zhou</dc:creator>
+  <link>https://henry2004y.github.io/posts/san-diago/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>今年圣诞和宝、獾一起飞到了加州圣地亚哥，自驾旅行了一周。第三次到加州，首次来到圣地亚哥，又是一番新奇的体验。一边旅行一边画图改稿子，现代的工作早已脱离的物理的局限，更多的精神层面的投入和平衡。</p>
+<p>这次从波士顿往返圣地亚哥，刚好从东北到西南跨越了整个美国大陆。出发时正值圣诞，清晨7点的飞机，我们提前订好了Uber的黑车，四点多爬起来赶去机场。之前在密歇根的时候被坑过一回，普通的Uber叫车服务即便提前预订，也是在指定时间的一小时前放单，于是小地方的凌晨根本没人接单。一个月前在波士顿搭车遇到一位中国司机，跟他咨询后才得知只有Black Ride提供确认预订，于是这次便选择试用一下。圣诞的凌晨，摸黑乘车奔驰到了机场，C航站楼一如既往的繁忙，拖家带口的人们和我们一样赶着出去旅行。提前准备的麦当劳汉堡出门前没来得及加热透，内部仍是凉的，不免得被数落了一通。赶在最后关头总有忙不过来的情况，引以为戒。</p>
+<p>圣地亚哥机场离城市非常近，降落的时候正好掠过中心区。我们提前租好了车，除了出停车场查验驾驶证，全程无人服务。这辆SUV也是个历经七万迈的老江湖了，踩油门明显有种壮志未酬的感觉，但依旧时不时吼两嗓子。宝提前查好了吃饭了地方，我们饿了两顿，直奔北边的小面馆。一碗豌杂、一碗牛肉面、一份狼牙土豆，吃得精光。吃完驾车来到圣地亚哥市里面的大公园徒步，弄了半天没明白停车费该如何支付，问了旁边车上一大姐得知直到年底都免费，笑着让我们享受最后的免费时光。沿着绿地走，路过一座高架桥，墨西哥风情的建筑扑面而来，博物馆都没开，但沿路的游人依旧络绎不绝。</p>
+<p>隔天，中途岛号航母参观，是我继明斯克航母之后第二艘参观的航母，也是继去年夏威夷参观二战驱逐舰后又一次登上军舰。小时候去明斯克的记忆已然不深了，但很显然中途岛号大了一截，内部能容纳4500人作业，1945年下海，1992年才由于火灾正式退役。</p>
+<p>UCSD开车绕了一圈，自成一体的校园，铺陈的建筑和校园风貌令我眼前一亮，仿佛来到了中国南方的校园。隶属于UCSD的水族馆40刀一人的门票破天荒的贵，里面东西不多，但是工作人员非常友善，露台直面太平洋，一半的门票价都献给了大海。</p>
+<p>洛杉矶的酒店列了十个可以访问的景点，我们误打误撞走过来五个：Rodeo Drive，贝弗利山下的购物街，高端商店里品尝了20刀一杯的奶昔；Santa Monica Pier，晚上开车兜风走马观花看了一眼；格里菲斯天文台，周一闭馆，但晚上九点依旧游人如织，我们准备付停车费时还得到好心黑人老哥赠送的停车票；星光大道，沿路都是美国演艺圈的著名演员留名的地砖，但两旁略有衰落萧条之感；环球影城，出乎意料地人多，每个项目基本上都排队个把小时，遗憾错过了影片拍摄地参观火车游，但久违地让我又乘坐了几把过山车。</p>
+<p>租车一共开了800迈约1300公里，除了到洛杉矶那天的快速路上有些惊险，以及在约书亚树公园等待入园走走停停的疲乏，其余时候的驾驶体验还是很好的。</p>
+<p>圣地亚哥和洛杉矶市里面的流浪汉依旧不少。圣诞期间，圣地亚哥市中心只有车流没有人流，高楼群下面四处可见推车、麻袋和帐篷。初到洛杉矶那天下午，我定错了导航的酒店位置，抵达时宝说周围都是流浪汉，住这儿都不敢下楼走，才意识到是弄错了地址。比弗利山附近就好很多，我们的酒店附近不少高层公寓，很类似国内的楼房，打理得干净现代。流浪汉聚集在市中心，一直是美国城市的一大特色，也是自由的代价。</p>
+<p>未整理完，稍后再来。</p>
+
+
+
+ ]]></description>
+  <category>travel</category>
+  <guid>https://henry2004y.github.io/posts/san-diago/</guid>
+  <pubDate>Tue, 06 Jan 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Unit Conversion Between SI and CGS</title>
+  <dc:creator>Hongyang Zhou</dc:creator>
+  <link>https://henry2004y.github.io/posts/unit/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>The conversion process is split into two very different categories:</p>
+<ol type="1">
+<li><strong>Mechanics (length, mass, force, energy):</strong> This is straightforward. The physical laws (e.g., <img src="https://latex.codecogs.com/png.latex?F=ma">) are identical, so you just convert the base units.</li>
+<li><strong>Electromagnetism (charge, field, potential):</strong> This is the confusing part. The physical laws themselves are written differently, which changes the very definition and dimensions of the units.</li>
+</ol>
+<p>Here is a breakdown of how to handle both.</p>
+<section id="the-easy-part-mechanics" class="level2">
+<h2 class="anchored" data-anchor-id="the-easy-part-mechanics">The “Easy” Part: Mechanics</h2>
+<p>In mechanics, both SI and CGS systems use the same equations. The only difference is the scale of the three base units:</p>
+<ul>
+<li><strong>Length:</strong> <img src="https://latex.codecogs.com/png.latex?1%20%5Ctext%7B%20meter%20(m)%7D%20=%20100%20%5Ctext%7B%20centimeters%20(cm)%7D"></li>
+<li><strong>Mass:</strong> <img src="https://latex.codecogs.com/png.latex?1%20%5Ctext%7B%20kilogram%20(kg)%7D%20=%201000%20%5Ctext%7B%20grams%20(g)%7D"></li>
+<li><strong>Time:</strong> <img src="https://latex.codecogs.com/png.latex?1%20%5Ctext%7B%20second%20(s)%7D%20=%201%20%5Ctext%7B%20second%20(s)%7D"></li>
+</ul>
+<p>To convert any derived unit, you simply use the <strong>Factor-Label</strong> Method (dimensional analysis).</p>
+<p>Example 1: Force (Newton to Dyne)</p>
+<ul>
+<li>The SI unit of force is the Newton (N). From <img src="https://latex.codecogs.com/png.latex?F=ma">, <img src="https://latex.codecogs.com/png.latex?1%20%5Ctext%7B%20N%7D%20=%201%20%5Ctext%7B%20kg%7D%20%5Ccdot%20%5Ctext%7Bm/s%7D%5E2">.</li>
+<li>The CGS unit of force is the dyne (dyn). From <img src="https://latex.codecogs.com/png.latex?F=ma">, <img src="https://latex.codecogs.com/png.latex?1%20%5Ctext%7B%20dyn%7D%20=%201%20%5Ctext%7B%20g%7D%20%5Ccdot%20%5Ctext%7Bcm/s%7D%5E2">.</li>
+</ul>
+<p>Let’s convert 1 N to dyn: <img src="https://latex.codecogs.com/png.latex?%0A1%20%5Ctext%7B%20N%7D%20=%201%20%5Cfrac%7B%5Ctext%7Bkg%7D%20%5Ccdot%20%5Ctext%7Bm%7D%7D%7B%5Ctext%7Bs%7D%5E2%7D%20%5Ctimes%20%5Cleft(%20%5Cfrac%7B1000%20%5Ctext%7B%20g%7D%7D%7B1%20%5Ctext%7B%20kg%7D%7D%20%5Cright)%20%5Ctimes%20%5Cleft(%20%5Cfrac%7B100%20%5Ctext%7B%20cm%7D%7D%7B1%20%5Ctext%7B%20m%7D%7D%20%5Cright)%20=%20100,000%20%5Cfrac%7B%5Ctext%7Bg%7D%20%5Ccdot%20%5Ctext%7Bcm%7D%7D%7B%5Ctext%7Bs%7D%5E2%7D%20=%2010%5E5%20%5Ctext%7B%20dyn%7D%0A"></p>
+<p>Example 2: Energy (Joule to Erg)</p>
+<ul>
+<li>The SI unit of energy is the Joule (J). <img src="https://latex.codecogs.com/png.latex?1%20%5Ctext%7B%20J%7D%20=%201%20%5Ctext%7B%20N%7D%20%5Ccdot%20%5Ctext%7Bm%7D">.</li>
+<li>The CGS unit of energy is the erg (erg). <img src="https://latex.codecogs.com/png.latex?1%20%5Ctext%7B%20erg%7D%20=%201%20%5Ctext%7B%20dyn%7D%20%5Ccdot%20%5Ctext%7Bcm%7D">.</li>
+</ul>
+<p>Let’s convert 1 J to erg: <img src="https://latex.codecogs.com/png.latex?1%20%5Ctext%7B%20J%7D%20=%201%20%5Ctext%7B%20N%7D%20%5Ccdot%20%5Ctext%7Bm%7D%20%5Ctimes%20%5Cleft(%20%5Cfrac%7B10%5E5%20%5Ctext%7B%20dyn%7D%7D%7B1%20%5Ctext%7B%20N%7D%7D%20%5Cright)%20%5Ctimes%20%5Cleft(%20%5Cfrac%7B100%20%5Ctext%7B%20cm%7D%7D%7B1%20%5Ctext%7B%20m%7D%7D%20%5Cright)%20=%2010%5E7%20%5Ctext%7B%20dyn%7D%20%5Ccdot%20%5Ctext%7Bcm%7D%20=%2010%5E7%20%5Ctext%7B%20erg%7D"></p>
+<p>Common Mechanical Conversions</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Quantity</th>
+<th style="text-align: left;">SI Unit</th>
+<th style="text-align: left;">CGS Unit</th>
+<th style="text-align: left;">Conversion</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Length</td>
+<td style="text-align: left;">meter (m)</td>
+<td style="text-align: left;">centimeter (cm)</td>
+<td style="text-align: left;"><img src="https://latex.codecogs.com/png.latex?1%20%5Ctext%7B%20m%7D%20=%20100%20%5Ctext%7B%20cm%7D"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Mass</td>
+<td style="text-align: left;">kilogram (kg)</td>
+<td style="text-align: left;">gram (g)</td>
+<td style="text-align: left;"><img src="https://latex.codecogs.com/png.latex?1%20%5Ctext%7B%20kg%7D%20=%201000%20%5Ctext%7B%20g%7D"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Force</td>
+<td style="text-align: left;">Newton (N)</td>
+<td style="text-align: left;">dyne (dyn)</td>
+<td style="text-align: left;"><img src="https://latex.codecogs.com/png.latex?1%20%5Ctext%7B%20N%7D%20=%2010%5E5%20%5Ctext%7B%20dyn%7D"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Energy</td>
+<td style="text-align: left;">Joule (J)</td>
+<td style="text-align: left;">erg (erg)</td>
+<td style="text-align: left;"><img src="https://latex.codecogs.com/png.latex?1%20%5Ctext%7B%20J%7D%20=%2010%5E7%20%5Ctext%7B%20erg%7D"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Pressure</td>
+<td style="text-align: left;">Pascal (Pa)</td>
+<td style="text-align: left;">Barye (Ba)</td>
+<td style="text-align: left;"><img src="https://latex.codecogs.com/png.latex?1%20%5Ctext%7B%20Pa%7D%20=%2010%20%5Ctext%7B%20Ba%7D%20(%5Ctext%7Bdyn%7D/%5Ctext%7Bcm%7D%5E2)"></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="the-hard-part-electromagnetism" class="level2">
+<h2 class="anchored" data-anchor-id="the-hard-part-electromagnetism">The “Hard” Part: Electromagnetism</h2>
+<p>Our confusion almost certainly comes from electromagnetism. Here, we primarily compare SI to the Gaussian CGS system, which is most common in physics (especially plasma physics and astrophysics).</p>
+<p>The Core Problem: The Equations Are Different</p>
+<ul>
+<li>SI: Introduces a new base unit, the <strong>Ampere (A)</strong>, for electric current. Charge (Coulomb) is a derived unit (<img src="https://latex.codecogs.com/png.latex?1%20%5Ctext%7B%20C%7D%20=%201%20%5Ctext%7B%20A%7D%20%5Ccdot%20%5Ctext%7Bs%7D">). The laws of E&amp;M require physical constants:
+<ul>
+<li>Permittivity of free space: <img src="https://latex.codecogs.com/png.latex?%5Cepsilon_0"></li>
+<li>Permeability of free space: <img src="https://latex.codecogs.com/png.latex?%5Cmu_0"></li>
+<li>These are related by <img src="https://latex.codecogs.com/png.latex?c%5E2%20=%201/(%5Cepsilon_0%20%5Cmu_0)">.</li>
+</ul></li>
+<li>Gaussian CGS: Does not introduce a new unit. Instead, it defines the unit of charge (the <strong>statcoulomb</strong> or <strong>esu</strong>) directly from Coulomb’s Law by setting the constant <img src="https://latex.codecogs.com/png.latex?k_e"> to <img src="https://latex.codecogs.com/png.latex?1"> (dimensionless).
+<ul>
+<li>SI Coulomb’s Law: <img src="https://latex.codecogs.com/png.latex?F%20=%20k_e%20%5Cfrac%7Bq_1%20q_2%7D%7Br%5E2%7D%20=%20%5Cfrac%7B1%7D%7B4%5Cpi%5Cepsilon_0%7D%20%5Cfrac%7Bq_1%20q_2%7D%7Br%5E2%7D"></li>
+<li>Gaussian Coulomb’s Law: <img src="https://latex.codecogs.com/png.latex?F%20=%20%5Cfrac%7Bq_1%20q_2%7D%7Br%5E2%7D"></li>
+</ul></li>
+</ul>
+<p>Because the fundamental equations are different, factors of <img src="https://latex.codecogs.com/png.latex?4%5Cpi">, <img src="https://latex.codecogs.com/png.latex?c"> (the speed of light), <img src="https://latex.codecogs.com/png.latex?%5Cepsilon_0">, and <img src="https://latex.codecogs.com/png.latex?%5Cmu_0"> appear in different places. The clearest way to see this is to compare Maxwell’s Equations and the Lorentz Force:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Equation</th>
+<th style="text-align: left;">SI System</th>
+<th style="text-align: left;">Gaussian CGS System</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Gauss’s Law (E)</td>
+<td style="text-align: left;"><img src="https://latex.codecogs.com/png.latex?%5Cnabla%20%5Ccdot%20%5Cvec%7BE%7D%20=%20%5Cfrac%7B%5Crho%7D%7B%5Cepsilon_0%7D"></td>
+<td style="text-align: left;"><img src="https://latex.codecogs.com/png.latex?%5Cnabla%20%5Ccdot%20%5Cvec%7BE%7D%20=%204%5Cpi%5Crho"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Gauss’s Law (B)</td>
+<td style="text-align: left;"><img src="https://latex.codecogs.com/png.latex?%5Cnabla%20%5Ccdot%20%5Cvec%7BB%7D%20=%200"></td>
+<td style="text-align: left;"><img src="https://latex.codecogs.com/png.latex?%5Cnabla%20%5Ccdot%20%5Cvec%7BB%7D%20=%200"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Faraday’s Law</td>
+<td style="text-align: left;"><img src="https://latex.codecogs.com/png.latex?%5Cnabla%20%5Ctimes%20%5Cvec%7BE%7D%20=%20-%5Cfrac%7B%5Cpartial%20%5Cvec%7BB%7D%7D%7B%5Cpartial%20t%7D"></td>
+<td style="text-align: left;"><img src="https://latex.codecogs.com/png.latex?%5Cnabla%20%5Ctimes%20%5Cvec%7BE%7D%20=%20-%5Cfrac%7B1%7D%7Bc%7D%5Cfrac%7B%5Cpartial%20%5Cvec%7BB%7D%7D%7B%5Cpartial%20t%7D"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Ampère-Maxwell</td>
+<td style="text-align: left;"><img src="https://latex.codecogs.com/png.latex?%5Cnabla%20%5Ctimes%20%5Cvec%7BB%7D%20=%20%5Cmu_0%20%5Cvec%7BJ%7D%20+%20%5Cmu_0%20%5Cepsilon_0%20%5Cfrac%7B%5Cpartial%20%5Cvec%7BE%7D%7D%7B%5Cpartial%20t%7D"></td>
+<td style="text-align: left;"><img src="https://latex.codecogs.com/png.latex?%5Cnabla%20%5Ctimes%20%5Cvec%7BB%7D%20=%20%5Cfrac%7B4%5Cpi%7D%7Bc%7D%5Cvec%7BJ%7D%20+%20%5Cfrac%7B1%7D%7Bc%7D%5Cfrac%7B%5Cpartial%20%5Cvec%7BE%7D%7D%7B%5Cpartial%20t%7D"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Lorentz Force</td>
+<td style="text-align: left;"><img src="https://latex.codecogs.com/png.latex?%5Cvec%7BF%7D%20=%20q(%5Cvec%7BE%7D%20+%20%5Cvec%7Bv%7D%20%5Ctimes%20%5Cvec%7BB%7D)"></td>
+<td style="text-align: left;"><img src="https://latex.codecogs.com/png.latex?%5Cvec%7BF%7D%20=%20q(%5Cvec%7BE%7D%20+%20%5Cfrac%7B%5Cvec%7Bv%7D%7D%7Bc%7D%20%5Ctimes%20%5Cvec%7BB%7D)"></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="how-to-convert-em-units" class="level2">
+<h2 class="anchored" data-anchor-id="how-to-convert-em-units">How to Convert E&amp;M Units</h2>
+<p>Since the dimensions themselves are different, you cannot use the simple factor-label method. You have two options:</p>
+<section id="method-1-use-a-rosetta-stone-conversion-table-easiest" class="level3">
+<h3 class="anchored" data-anchor-id="method-1-use-a-rosetta-stone-conversion-table-easiest">Method 1: Use a “Rosetta Stone” Conversion Table (Easiest)</h3>
+<p>This is what most people do. Memorize or look up the key conversion factors. The symbol “<img src="https://latex.codecogs.com/png.latex?%5Cleftrightarrow">” is often used to show a correspondence rather than an equality, as the dimensions are not the same.</p>
+<p>Common E&amp;M Conversions (SI <img src="https://latex.codecogs.com/png.latex?%5Cleftrightarrow"> Gaussian CGS)</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Quantity</th>
+<th style="text-align: left;">SI Unit</th>
+<th style="text-align: left;">Gaussian CGS Unit</th>
+<th style="text-align: left;">Conversion Factor</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Magnetic Field (<img src="https://latex.codecogs.com/png.latex?B">)</td>
+<td style="text-align: left;">Tesla (T)</td>
+<td style="text-align: left;">Gauss (G)</td>
+<td style="text-align: left;"><img src="https://latex.codecogs.com/png.latex?1%20%5Ctext%7B%20T%7D%20%5Cleftrightarrow%2010%5E4%20%5Ctext%7B%20G%7D"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Electric Field (<img src="https://latex.codecogs.com/png.latex?E">)</td>
+<td style="text-align: left;">Volt/meter (V/m)</td>
+<td style="text-align: left;">Statvolt/cm (statV/cm)</td>
+<td style="text-align: left;"><img src="https://latex.codecogs.com/png.latex?1%20%5Ctext%7B%20statV/cm%7D%20%5Cleftrightarrow%202.9979%20%5Ctimes%2010%5E4%20%5Ctext%7B%20V/m%7D"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Charge (<img src="https://latex.codecogs.com/png.latex?q">)</td>
+<td style="text-align: left;">Coulomb (C)</td>
+<td style="text-align: left;">Statcoulomb (statC or esu)</td>
+<td style="text-align: left;"><img src="https://latex.codecogs.com/png.latex?1%20%5Ctext%7B%20C%7D%20%5Cleftrightarrow%202.9979%20%5Ctimes%2010%5E9%20%5Ctext%7B%20statC%7D"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Potential (<img src="https://latex.codecogs.com/png.latex?%5Cphi">)</td>
+<td style="text-align: left;">Volt (V)</td>
+<td style="text-align: left;">Statvolt (statV)</td>
+<td style="text-align: left;"><img src="https://latex.codecogs.com/png.latex?1%20%5Ctext%7B%20statV%7D%20%5Cleftrightarrow%20299.79%20%5Ctext%7B%20V%7D"></td>
+</tr>
+</tbody>
+</table>
+<p>Note: The factor <img src="https://latex.codecogs.com/png.latex?2.9979..."> is the numerical value of <img src="https://latex.codecogs.com/png.latex?c"> (speed of light) in units of <img src="https://latex.codecogs.com/png.latex?10%5E8%20%5Ctext%7B%20m/s%7D">. It’s often approximated as <img src="https://latex.codecogs.com/png.latex?3">.</p>
+<p>The most common conversion you will see in physics is for the magnetic field: <img src="https://latex.codecogs.com/png.latex?%0A1%20%5Ctext%7B%20Tesla%7D%20=%2010%5E4%20%5Ctext%7B%20Gauss%7D%0A"></p>
+</section>
+</section>
+<section id="method-2-re-derive-the-conversion-from-the-equations-the-fundamental-way" class="level2">
+<h2 class="anchored" data-anchor-id="method-2-re-derive-the-conversion-from-the-equations-the-fundamental-way">Method 2: Re-derive the Conversion from the Equations (The “Fundamental” Way)</h2>
+<p>This shows why the conversion factors are what they are. Let’s find the conversion for charge using Coulomb’s Law.</p>
+<ol type="1">
+<li><p>Start with the two equations for force:</p>
+<ul>
+<li>SI: <img src="https://latex.codecogs.com/png.latex?F_%7BSI%7D%20=%20%5Cfrac%7B1%7D%7B4%5Cpi%5Cepsilon_0%7D%20%5Cfrac%7Bq_%7BSI%7D%5E2%7D%7Br_%7BSI%7D%5E2%7D"></li>
+<li>CGS: <img src="https://latex.codecogs.com/png.latex?F_%7BCGS%7D%20=%20%5Cfrac%7Bq_%7BCGS%7D%5E2%7D%7Br_%7BCGS%7D%5E2%7D"></li>
+</ul></li>
+<li><p>Use known values:</p>
+<ul>
+<li>The SI constant <img src="https://latex.codecogs.com/png.latex?k_e%20=%201%20/%20(4%5Cpi%5Cepsilon_0)%20%5Capprox%209%20%5Ctimes%2010%5E9%20%5Ctext%7B%20N%7D%20%5Ccdot%20%5Ctext%7Bm%7D%5E2/%5Ctext%7BC%7D%5E2">.</li>
+<li>From mechanics, we know <img src="https://latex.codecogs.com/png.latex?1%20%5Ctext%7B%20N%7D%20=%2010%5E5%20%5Ctext%7B%20dyn%7D"> and <img src="https://latex.codecogs.com/png.latex?1%20%5Ctext%7B%20m%7D%20=%20100%20%5Ctext%7B%20cm%7D">.</li>
+</ul></li>
+<li><p>Set up an equivalence. Let’s find the CGS charge (<img src="https://latex.codecogs.com/png.latex?q_%7BCGS%7D">) that is equivalent to <img src="https://latex.codecogs.com/png.latex?1%20%5Ctext%7B%20C%7D"> of SI charge (<img src="https://latex.codecogs.com/png.latex?q_%7BSI%7D">). We’ll use <img src="https://latex.codecogs.com/png.latex?r_%7BSI%7D%20=%201%20%5Ctext%7B%20m%7D"> and <img src="https://latex.codecogs.com/png.latex?r_%7BCGS%7D%20=%20100%20%5Ctext%7B%20cm%7D">.</p></li>
+<li><p>Calculate the force in SI:</p>
+<ul>
+<li><img src="https://latex.codecogs.com/png.latex?F_%7BSI%7D%20=%20(9%20%5Ctimes%2010%5E9)%20%5Cfrac%7B(1%20%5Ctext%7B%20C%7D)%5E2%7D%7B(1%20%5Ctext%7B%20m%7D)%5E2%7D%20=%209%20%5Ctimes%2010%5E9%20%5Ctext%7B%20N%7D"></li>
+</ul></li>
+<li><p>Convert that force to CGS:</p>
+<ul>
+<li><img src="https://latex.codecogs.com/png.latex?F_%7BCGS%7D%20=%20(9%20%5Ctimes%2010%5E9%20%5Ctext%7B%20N%7D)%20%5Ctimes%20%5Cleft(%20%5Cfrac%7B10%5E5%20%5Ctext%7B%20dyn%7D%7D%7B1%20%5Ctext%7B%20N%7D%7D%20%5Cright)%20=%209%20%5Ctimes%2010%5E%7B14%7D%20%5Ctext%7B%20dyn%7D"></li>
+</ul></li>
+<li><p>Solve for the CGS charge <img src="https://latex.codecogs.com/png.latex?q_%7BCGS%7D"> using the CGS equation: <img src="https://latex.codecogs.com/png.latex?%0AF_%7BCGS%7D%20=%20%5Cfrac%7Bq_%7BCGS%7D%5E2%7D%7Br_%7BCGS%7D%5E2%7D"> <img src="https://latex.codecogs.com/png.latex?%0A9%20%5Ctimes%2010%5E%7B14%7D%20%5Ctext%7B%20dyn%7D%20=%20%5Cfrac%7Bq_%7BCGS%7D%5E2%7D%7B(100%20%5Ctext%7B%20cm%7D)%5E2%7D"> <img src="https://latex.codecogs.com/png.latex?%0Aq_%7BCGS%7D%5E2%20=%20(9%20%5Ctimes%2010%5E%7B14%7D)%20%5Ctimes%20(100%5E2)%20=%20(9%20%5Ctimes%2010%5E%7B14%7D)%20%5Ctimes%20(10%5E4)%20=%209%20%5Ctimes%2010%5E%7B18%7D%20%5Ctext%7B%20(statC)%7D%5E2"> <img src="https://latex.codecogs.com/png.latex?%0Aq_%7BCGS%7D%20=%20%5Csqrt%7B9%20%5Ctimes%2010%5E%7B18%7D%7D%20=%203%20%5Ctimes%2010%5E9%20%5Ctext%7B%20statC%7D"></p></li>
+<li><p>Result: <img src="https://latex.codecogs.com/png.latex?1%20%5Ctext%7B%20C%7D%20%5Cleftrightarrow%203%20%5Ctimes%2010%5E9%20%5Ctext%7B%20statC%7D"> (using the approximation <img src="https://latex.codecogs.com/png.latex?c%20%5Capprox%203%20%5Ctimes%2010%5E%7B10%7D%20%5Ctext%7B%20cm/s%7D">).</p></li>
+</ol>
+</section>
+<section id="summary-and-final-advice" class="level2">
+<h2 class="anchored" data-anchor-id="summary-and-final-advice">Summary and Final Advice</h2>
+<ol type="1">
+<li>For Mechanics: Use the Factor-Label Method by converting meters, kilograms, and seconds.</li>
+<li>For E&amp;M: The equations themselves are different. Do not use the factor-label method.</li>
+<li>Golden Rule: Never mix SI and CGS units in the same equation. If you have a <img src="https://latex.codecogs.com/png.latex?B">-field in Gauss, your velocities must be in cm/s, your <img src="https://latex.codecogs.com/png.latex?E">-field in statV/cm, and you must use the CGS form of the equation (e.g., Lorentz force with the <img src="https://latex.codecogs.com/png.latex?%5Cvec%7Bv%7D/c"> term).</li>
+<li>Practical Tip: When reading a paper or textbook, the first thing to check is which unit system is being used. This is often stated in the introduction or methods section. Engineering fields almost exclusively use SI. Many theoretical physics and astrophysics fields use Gaussian CGS.</li>
+</ol>
+
+
+</section>
+
+ ]]></description>
+  <category>math</category>
+  <guid>https://henry2004y.github.io/posts/unit/</guid>
+  <pubDate>Thu, 23 Oct 2025 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Computer Hardwares and Drivers</title>
+  <dc:creator>Hongyang Zhou</dc:creator>
+  <link>https://henry2004y.github.io/posts/hardware/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<section id="装机实录" class="level2">
+<h2 class="anchored" data-anchor-id="装机实录">装机实录</h2>
+<p>第一次装机，记录一下过程。实践出真知。</p>
+<p>上个月让表弟从舅舅那里拉过来一台主机，比较老的配置，好像是Intel 10代以前的四核CPU，2*8GB内存，加上GTX1060的GPU。折腾了一下，死活没接上显示，查了一下可能是内存条接触不良。心下一想，索性直接去配了一台新主机，并且参考了舅舅的意见，去掉了机械硬盘和GPU，避免第一次装多些额外的麻烦。做了一些功课，考虑CPU次旗舰，工作编程软件优先，以后升级空间，于是选定了以下配置：</p>
+<ol type="1">
+<li>CPU: Intel Core Ultra 7 265K Arrow Lake 20 core.这是15代，英特尔重新换了命名，颇为令人困惑。这一代为了降低功耗取消了超线程，8个性能核12个能效核。据说和前几代相比，能效核的性能大幅上升，并且没有缩缸风险。K说明自带核显，查了下性能大概略逊于主机上的1060。</li>
+<li>Motherboard: ASUS Z890 AYW GAMING WIFI W Intel LGA 1851 ATX. 这个是和CPU捆绑销售的,价格合理，旗舰主板，做工精良。</li>
+<li>Memory: G.Skill Ripjaws S5 2*16 GB DDR5-6000 PC5-48000。5代和4代似乎没什么速度差距，就是通道数目有些变化。现在的GPU里面的DDR好像编号都到6代了。内存现在非常便宜。本来考虑直接上64GB的，但想着反正一共四个插槽，先从32GB开始，要是觉得还有需求再去买两条就好了。</li>
+<li>SSD: Samsung 990 EVO Plus 2TB V NAND. 固态硬盘都是三星的天下。</li>
+<li>Power: MSI MAG A750GL 750 W ATX 3.1 Compatible。没有概念，本来在网上订的另外的店员，取货的店里刚好没有，于是店员就推荐了这一款，一样价，100刀。</li>
+<li>Case: Lian Li O11 Vision Compact Tempered Glass ATX Mid Tower. 白色机箱，很宽，玻璃壳，外观很简洁干净。</li>
+<li>Fan: Be Quiet PURE ROCK 3 CPU Air Cooler。简单挑了个40刀的中间价格。自带硅脂，无需再单独购入thermal paste。</li>
+</ol>
+<p>以上这些加起来855刀，我觉得十分划算。考虑之后加一块5070的显卡，大概550刀。据说50系列销量不佳，之后还会降价，咱拭目以待。</p>
+<p>整个硬件组装过程还是比较顺利的，顺序是CPU-&gt;memory-&gt;SSD-&gt;Fan-&gt;Case-&gt;Power。唯一就是接线的时候第一次少接了几根，第一次接电没点亮。重新接好了就没问题。真正麻烦的是软件。我预先购买了一块USB，在Ubuntu官网了拷了盘，25.04。结果装好了，没有Wifi驱动。一搜，首先网友盲推LTS版本Ubuntu 24，说是新版本可能不稳定。我于是又重新拷USB，装上了24——一样，还是没有Wifi选项。又搜了半天，看到一条记录是Linux目前没有该款主板的网卡驱动，说是太新。顿时非常郁闷，那就意味这无论装哪个Linux操作系统都会遇到一样的问题。没办法，只能转战Windows。没有单独买个人版，利用学校的微软账号从Azure上面弄到一个序列号，再学习了一下Win 11的U盘安装方法。这时之前用作Ubuntu系统的安装盘无法被Windows的安装拷贝程序识别。弄半天发现是需要手动格式化，先在图形界面操作，报错read-only。又看了一阵找到一个Windows自带的命令行程序能修改读写权限，搞了两遍终于格式化成功。然后拷贝程序顺利识别，拿着U盘再去新机器上刷掉Ubuntu装Win11。第一次尝试出现了GPT header corruption错误，可能是分区错误，要调整BIOS设置。又是个坑。折腾了好一圈，看到屏幕上的建议把Boot Sector Recovery Policy 从User变成了Auto，退出BIOS，电脑自己重启了几遍后成功进入Win11系统。然而，此时竟然依然没有Wifi驱动……我打开主板说明书，翻到了驱动安装的页面，扫描二维码，到ASUS的官网注册了这块主板，用笔记本下载了WLAN和Wifi的驱动到U盘，插回PC，安装。终于，几经折腾，下午一点半开始，晚上出去吃了个饭俩小时，回来接着断断续续看，直到晚上11点42分全部搞定。偏底层的部分没有经验，不知道驱动和兼容性是这么麻烦的环节。其实现在参考资料已经很多了，但没有动手前还是很难考虑周全。我要是会写驱动，那就是和真计算机科班出身的一样了。这本来也是操作系统里面十分麻烦的环节。目前仍有无线网卡和蓝牙的驱动问题没有解决。</p>
+<p>剩下的软件安装都十分顺利，WSL2+Ubuntu、VSCode、Zsh、Python、Julia、SSH、ParaView，基本一次完成。</p>
+<section id="gpu" class="level3">
+<h3 class="anchored" data-anchor-id="gpu">GPU</h3>
+<p>之后单独买了一块RTX 5070 12GB ASUS的显卡，原价550刀，加税580刀。安装起来很顺利，从主机上卸下两块钢板用来接显卡输出，将显卡对准主板上的PCIE插槽插入即可。最后把视频信号输出换到显卡上面，主板和Win11系统都能自动识别显卡。补一个显卡驱动，装上CUDA，GPU的程序也能跑了。 这样总成本是1435刀，和一开始的预期差不多。</p>
+</section>
+<section id="wifi-bluetooth" class="level3">
+<h3 class="anchored" data-anchor-id="wifi-bluetooth">Wifi &amp; Bluetooth</h3>
+<p>一开始装Ubuntu的时候，wifi连不上，最后查证是因为缺少网卡驱动。后来换成了Windows 11，wifi没问题了，但是蓝牙连接依旧没有成功，我以为还是驱动的问题。最近为了和宝一起玩儿游戏，考虑弄个外置音箱，差点就去直接买了一台有线的。宝说她有个索尼的蓝牙音箱，我们试了一下，音箱和手机连接正常，但是和电脑无法连接。手机和电脑连接也正常，但是电脑和音箱的组合就是不行。尝试更新驱动无果后，我在路上和等午饭时一直在搜索是否有相关的信息，逐步发现有人提到wifi天线的问题。把wifi和蓝牙放在一起搜，结果显示一根天线同时支持二者。寻思着装机时没注意还有天线，我以为板载wifi就是直接在主板上内置了，不需要天线。回家一翻，发现真的盒子里还有未拆封的天线，接口是主机后的两根金色的圆孔。搭好接上，再次尝试，一次成功。</p>
+<p>这说明，没有天线时wifi能登录是因为屋子里的无线信号足够强，显示只有两三格时也能用。但是蓝牙的信号很弱，尤其是音箱的蓝牙，缺少天线的时候就搜不到。装上外接天线，不仅蓝牙可以用了，wifi的信号也都到了满格。</p>
+</section>
+</section>
+<section id="hardware-for-coding" class="level2">
+<h2 class="anchored" data-anchor-id="hardware-for-coding">Hardware for coding</h2>
+<p>Here is a <a href="https://biojulia.net/post/hardware/">post</a> from BioJulia for scientists on how to write nice codes given the knowledge of computer hardwares. Very nice. Real workers know their tools.</p>
+
+
+</section>
+
+ ]]></description>
+  <category>programming</category>
+  <category>hardware</category>
+  <guid>https://henry2004y.github.io/posts/hardware/</guid>
+  <pubDate>Sun, 17 Aug 2025 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Des Moines之行</title>
+  <dc:creator>Hongyang Zhou</dc:creator>
+  <link>https://henry2004y.github.io/posts/iowa/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>今年的GEM和CEDAR合并了，在Iowa的首府Des Moines举办。NSF的资金比较紧张，合办能省不少钱。</p>
+<p>首先从Des Moines的发音讲起。这名字一看就不是英语名字，发音时s都被吞掉了，记为/dəˈmɔɪn/。据说城市名源于法语，因流经城市的河流”Rivière des Moines”译做僧侣之河而得名。美国第81大城市，人口不到30万，大农村州政府所在地。第一次来到Iowa，我对Des Moines的城镇规划刮目相看。市里一条河流将城镇作东西两岸，东岸州金顶议会大厦盘踞于地势最高点，四下各式建筑错落有致，新房迭起；西岸市中心办公区，主体建成于50年前至20年前，人烟稀少，但空中连廊遍布，干净整洁，显然是精心设计打理的。河流两岸草地平整，轮滑公园到了晚上热闹非凡。市内支柱产业是保险、农业设备和物流，相关从业人员占据了1/4人口。</p>
+<p>从酒店去机场的路上和Uber司机小哥聊天，他说他们家2018年从加州搬过来定居。他的孩子们喜欢雪，爱荷华四季分明，他们一家很喜欢。查了一下，最冷的一月平均气温-5摄氏度，最热的七月平均气温24摄氏度，每日相对湿度70%左右，各方面都很平衡。</p>
+<p>Iowa近些年的人口增长主要来自外来移民，而其中的亚洲移民约占40%，主要来自越南、中国和印度。这一点从市中心的饮食就能看出来，越南粉店不少，越南超市也很近。酒店河对岸有个Asian Garden，实则是中华文化园，有一个牌坊，十二生肖的石刻，刻着“诚信”、“友善”等等传统美德的巨石，以及仿江南水乡庭院的木板桥。习大大四十年前曾经到访爱荷华考察农业，2012年的时候访美又专程回访，也让爱荷华和中国间建立起了一层特殊的缘分。爱荷华是美国农业重镇，产量和出口量均列全美第一，美国粮仓之名毫不为过。从空中俯视，这里土地广袤、沃野千里，自然条件得天独厚，也难怪农业如此发达。</p>
+<p>我们的会场位于城市河流西岸的东北角，一旁连接着篮球、室内足球和冰球的体育馆，另一侧经由希尔顿酒店从空中连廊对接其它的高楼建筑。会场内并无吃饭的地方，每日午晚均需徒步行至南部寻觅食物。开了四天会后于会场的宴会厅里举行了晚宴，和去年的GEM相差不大，但有意思的是期间进行了一个CEDAR-GEM问答对抗赛，由在场的400名科学工作者现场扫码回答7个单选问题，包括你认为最成功的太空计划，你印象最深刻的仰望天空是看到的东西，你在何时准备报告，以及你来开会的目的等等。大家的反应还算热烈，而我更好奇在这样一群人中的认知是否相同。诸如最成功的太空计划，毫无疑问第一名是Voyager，但我非常惊讶MMS竟然能排在第二名。恰巧周四中午还和Brian在讨论这个，我们聊到空调的发明是由于纽约的报社需要在印刷报纸之后保持室内干燥，低因咖啡的发明是由于从非洲运输咖啡豆的船舱里漏水，人们发现海水浸泡下咖啡因竟然被稀释了。这些有意思的东西，包括爱荷华空间科学最出名的Van Allen发现的辐射带，都是带着许多意外色彩的。MMS最大的意外发现是什么？是唯电子重联。我感觉这个旗舰项目最大的成就在于工程，把所有仪器的精度都提高了一个量级以上，并且验证了多卫星重构三维结构的可行性。MMS能排在CLUSTER和诸多其它项目之上，在于群体的视角、当下和过往、以及未来的选择。</p>
+<p>周五虽然还有报告，但我毅然决定出去转转。照着地图扫了一遍，圈定了三个地点：Iowa History Museum，Iowa State Capital，以及Science Center of Iowa。爱荷华的历史也没太多复杂的成分，就是印第安原住民和外来欧洲移民的角力，近现代工农业的发展，美国内战的影响，再到现代军事和电影产业。这座历史博物馆不大，但外形红墙交错，我很喜欢。一楼大厅很空，一侧摆放着由于市里保险公司盖楼从地下挖掘出来的猛犸象骨骼，另一侧挂着当年911事件美国人民和被塔利班劫持的4架飞机之间的奋战。从博物馆出来，沿着山坡的台阶一路向上，就走到了爱荷华议会大楼。这是一座宫殿式的建筑，中间的金顶尤其醒目，内部装饰一股浓厚的罗马风格，大理石的基底，金灿灿的中庭，大气恢弘。一楼左右两侧都是正在使用的政府办公场所，秘书室、州长办公室、小法庭。州长办公室门口摆放着她生平履历，一路从早年的校园篮球队到后来从军从政，以及一路获得的奖章勋章。参众两院的议事厅分立二楼两侧，中央各自摆放着林肯、华盛顿以及当今总统的画像。据说爱荷华是美国唯一把总统像摆放在中间的州。介绍的导游是位声音洪亮的大叔，热情洋溢地讲解着日常议会发生的事情，甚至于高中生为了修学分在参议院里面端茶送水取文件做作业也有提及。二楼中央是一间图书馆，高十余米，非常靓丽恢弘，经典的绿罩灯、螺旋楼梯，可惜如今仅保留了一个壳，已无人在其中修订阅读。从三楼的暗门可以踏上92级台阶到达金顶之下，道路狭小仅容一人通过，在上面人人讲话可以声如洪钟。往下一望，各层地砖纹路迥异，目光直抵一楼，如同近50米深井，令人心头一悸。从窗口向外望去，正前方呈现的是Des Moines中心全景。令人困惑的是门口三座大炮正对山下，走进一看是美西战争时缴获的战利品，不知为何被带到了爱荷华的首府。仅此一处，已让我觉得不虚此行。</p>
+<p>下午吃过午饭后，步行10分钟来到科技馆参观。这里门票17刀，我满怀期待内有乾坤，进入后只觉差强人意。楼道里满是孩子们的喧闹声，大人们几乎无一例外都是陪孩子来的，除了我和组里同事俩闲杂人等。一楼有个乐高中心，哈利法塔、金门大桥、胡佛大坝、埃及金字塔、罗马斗兽场、以及这座科学中心本身，不知是哪些位神人的作品，都不是一般乐高门店里能找到的。旁边一个小朋友的动手乐园，搭电路、做帆船、钻木头、切树桩，如果是小朋友来肯定很兴奋。美国家长也是心大，小学生拿起锯子和电钻挥舞也不带担心的。小时候我也曾经拥有一个科学实验箱，包括声、光、力、电的各色小实验。啥也没特明白，就是学会了自己接电池弄个点灯，躲在被窝里照亮Game Boy打游戏。设想，如果那时候有个科技馆可以让我上手来折腾，我也会非常开心吧。另一侧有个小剧场，一个大学生模样的男生周围站着一圈小朋友，我们半程进去只听见些火焰、辐射之类的词语，也不知多少小脑袋真的在听。楼上三个馆，一个户外馆摆了些当地的动物，包括猫头鹰和蝙蝠的标本和几条活的响尾蛇。一个天气预报演播室，背后一片绿幕，据说每周五真的会有电视台的人来现场拍摄。第二个力学馆，全是互动道具，压力炮、弹力球、齿轮组、一排单摆、一块自制火箭发射台、还有风力驱动的轨道球。其中一台仪器是个大型吹风机，对着天上吹，把塑料球放在中间能在一段时间内保持平衡，利用的是400年前发现的经典的伯努利原理。然而玩儿的过程中我发现，不是所有的初始条件都能让小球抵达平衡点，并且经过一段时间，这种平衡都会被打破。如今的计算机仿真，能否完美重现这些现实中的物理过程？最后一个厅是天文馆，一片巨大的椭圆形巨幕，自选节目，播放的内容从星云到极光，就是朴实无华的视觉震撼。后面的互动展示也还成，微软Kinect捕捉的手搓黑洞，可见光、紫外、和X光频段下的太阳影像，还能让我学点新东西。毫无意外的，三人举起美国第一课人造卫星火箭模型的照片和样品模型陈列在关门口最醒目的位置，内部Van Allen设计的粒子载荷电路还清晰可见。没来爱荷华之前，我是真不了解Van Allen当年一直在University of Iowa工作。现在想想，他的传奇也带来了这所大学空间物理系半个多世纪的繁荣。爱荷华大学位于Iowa City,距离Des Moines一个半小时车程，也是座漂亮精巧的大学城。学校的设施远比我想象得现代化，再次体现出这里的人们在悉心经营着自己工作生活的地方。</p>
+<p>从科技馆里出来已是三点。依体量而言，17刀的门票略显昂贵；周五的下午，满是小朋友和他们的祖辈带来游玩嬉戏。但我还是觉得不亏：走过许许多多的科技馆，每一家都有自己的风格，这种体验感，是不可复制的。SCI刚好构成了爱荷华科技馆首字母的缩写，一个美妙的巧合，也可能预示着这里的人们始终带着对科学的向往。如果让我提一个建议，我会说，让农业单独作为一个展馆，才能体现出爱荷华相较于其他地方最与众不同的特色。</p>
+<p>一趟旅行结束了，我很享受。科学的向往不为经费所扰，我们从事的工作不为挣钱而存在。向老师们请教，是件快乐的事。</p>
+
+
+
+ ]]></description>
+  <category>travel</category>
+  <guid>https://henry2004y.github.io/posts/iowa/</guid>
+  <pubDate>Sun, 29 Jun 2025 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>TV Display Techniques Review</title>
+  <dc:creator>Hongyang Zhou</dc:creator>
+  <link>https://henry2004y.github.io/posts/tv/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<ul>
+<li><p>Plasma 等离子体</p>
+<ul>
+<li>比LCD亮度更高，适合户外大屏</li>
+<li>响应快（~ O(μs), compared to O(ms) for LCD）</li>
+<li>显示原理无电磁场介入，抗电磁干扰</li>
+<li>耗电（&gt; 300 W），烧屏</li>
+<li>难以小型化，制造工艺复杂</li>
+</ul></li>
+<li><p>LCD: Liquid Crystal Display 液晶显示器</p>
+<ul>
+<li>偏振片，液晶</li>
+<li>根据电压施加方向细分为VA（施加电压呈垂直螺旋状偏转）、IPS（施加电压呈垂直螺旋状偏转）、TN（施加电压呈垂直旋转）</li>
+</ul></li>
+<li><p>QLED是在LCD的基础上对背光进行改进，实现更广色域显示。但是QLED仍属于LCD范畴，和OLED完全不同。</p></li>
+<li><p>mini-LED也是LCD范畴。所谓mini，指的是分区背光而非整体背光。此类技术在局部亮域从侧面看会有光晕效果。</p></li>
+<li><p>LED: Light-Emitting Diode 发光二极管</p>
+<ul>
+<li>新的技术研究方向逐渐转向LED</li>
+<li>基础单元为发光二极管，电流强度决定亮度，单色。为显示彩色，每个像素点有红、绿、篮三种灯珠。</li>
+</ul></li>
+<li><p>OLED: Organic LED</p>
+<ul>
+<li>微型LED的一类，对比度极高，无光晕。</li>
+<li>在薄膜电路上涂抹荧光材料，发出三色光。可单独控制每个像素的背光。</li>
+<li>容易实现曲面屏、折叠屏。</li>
+<li>有机材料寿命短，不同颜色材料损耗不同-&gt;烧屏。</li>
+<li>QD-OLED用量子点技术解决不同材料寿命不同的问题。</li>
+</ul></li>
+<li><p>micro-LED</p>
+<ul>
+<li>无机材料</li>
+<li>灯珠可以做得够小，但巨量转移技术成本较高（把大量灯珠放置在基板上）</li>
+</ul></li>
+</ul>
+<iframe src="//player.bilibili.com/player.html?isOutside=true&amp;aid=558168733&amp;bvid=BV1Me4y1k72b&amp;cid=842034398&amp;p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true">
+</iframe>
+<iframe src="//player.bilibili.com/player.html?isOutside=true&amp;aid=892715799&amp;bvid=BV1mP4y1J7Up&amp;cid=470557936&amp;p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true">
+</iframe>
+
+
+
+ ]]></description>
+  <category>tech</category>
+  <guid>https://henry2004y.github.io/posts/tv/</guid>
+  <pubDate>Sat, 14 Jun 2025 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>染发剂</title>
+  <dc:creator>Hongyang Zhou</dc:creator>
+  <link>https://henry2004y.github.io/posts/hair/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>老妈需要了解市场上的染发剂是否对人体有损伤。</p>
+
+
+
+ ]]></description>
+  <category>math</category>
+  <guid>https://henry2004y.github.io/posts/hair/</guid>
+  <pubDate>Mon, 19 Aug 2024 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Machine Learning Overview and Examples</title>
+  <dc:creator>Hongyang Zhou</dc:creator>
+  <link>https://henry2004y.github.io/posts/ai/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<blockquote class="blockquote">
+<p>A computer program is said to learn from experience E with respect to some class of tasks T and performance measure P if its performance at tasks in T, as measured by P, improves with experience E. – Tom M. Mitchell, 1997</p>
+</blockquote>
+<p>在人工智能的年代保持人性。</p>
+<section id="感悟" class="level2">
+<h2 class="anchored" data-anchor-id="感悟">感悟</h2>
+<p>无监督聚类的核心思路有两种，一是距离，而是密度。</p>
+</section>
+<section id="references" class="level2">
+<h2 class="anchored" data-anchor-id="references">References</h2>
+<ul>
+<li><a href="https://aibydoing.com/intro">AI by Doing</a></li>
+</ul>
+
+
+</section>
+
+ ]]></description>
+  <category>math</category>
+  <guid>https://henry2004y.github.io/posts/ai/</guid>
+  <pubDate>Sat, 10 Aug 2024 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Notes on Large Language Models</title>
+  <dc:creator>Hongyang Zhou</dc:creator>
+  <link>https://henry2004y.github.io/posts/llm/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>Bilibili, 大模型微调，LoRA</p>
+
+
+
+ ]]></description>
+  <category>math</category>
+  <guid>https://henry2004y.github.io/posts/llm/</guid>
+  <pubDate>Thu, 25 Jul 2024 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>BU篮球半年记</title>
+  <dc:creator>Hongyang Zhou</dc:creator>
+  <link>https://henry2004y.github.io/posts/basketball/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>来BU打球半年有余，从一开始的不太适应到现在持续地和各种水平的选手过招，见识了不少人，也见证了自己的成长。常来的球友不少，偶尔光顾的众多，不断地观看和切磋，为了自己热爱的运动挥洒汗水。</p>
+<section id="对手印象" class="level2">
+<h2 class="anchored" data-anchor-id="对手印象">对手印象</h2>
+<ul>
+<li><p>BU华人球队的教练：他的力量略强于我，速度略逊于我。防守时喜欢对位协防人，体能的原因喜欢偷懒；进攻端持球核心打法，传球威胁很大，投篮能力强于BU华人球队所有队员，大概传六投四的比例。他不好防，因为有篮不能放太远，运球不追求速度但是节奏感很好，上篮慢悠悠的但低手上篮的手感不错。对位几次后，找到的最佳策略是逼他中距离急停跳投，受限于身体素质，无论是绕掩护还是生突的爆发力都不够，空位流畅舒展的投篮动作受到挤压后变形命中率下降很多。</p></li>
+<li><p>BU华人球队控卫：个子矮，大约165.爆发力极好，跳起来能摸筐。投篮弧度极高，在比赛强度的无球跑位中有能力瞬间甩开对手完成动作，是该队外线第一人。传球手法到位，传五投五的比例。然而突破攻击篮筐的效率很低，无论运球再流畅、速度再出色，到了篮下总是会被干扰进而打铁。两方面原因，其一是力量对抗不足，容易失去平衡；其二是臂展和手臂力量不足，起球后容易失去对球的控制。</p></li>
+<li><p>BU华人球队新人锋线：182左右，臂展长，身体素质好。喜欢单手完成上篮。投篮有明显甩的动作，不好封盖，命中率不稳，喜欢尝试高难度。年轻气盛，喜欢顶有球单防，但是容易吃假动作和掩护。组织串联意愿很低。在我看来属于全面弱化版的启轩Steven。</p></li>
+<li><p>BU华人球队得分后卫：跟我差不多高，速度快，第一次跟他打球的时候连连感慨自己跟不上年轻人的步伐了。投篮姿势是推的，辅助手有发力，有点篮子但没那么准。快攻的时候展示过欧洲步十分惊艳。</p></li>
+<li><p>John Wong: 香港人，左撇子。他的投篮和一般人不同，落脚时习惯右脚在前左脚在后，但是接球投篮的命中率相当可观。空切嗅觉很好，也有点抛投，但是运球能力一般，只走左边，防守时只要贴着堵左边就能限制。面如死灰，球场上毫无情感波澜。</p></li>
+<li><p>Ryan: 左撇子白人，偷下能力非常强。上篮都是几乎脚不离地的低手舔篮，反篮也有两下子。三分神经刀，姿势不标准，出手点低但速度快。标准魔球打法，没有中距离。</p></li>
+<li><p>Brian：个子180，身体强壮的内线。进攻全凭三板斧：快下、定点三分、背转身跳投。下快攻跑得比后卫还快。包夹出球意愿不错，手法一般。各项指标中最突出的是体力，作为有着健美身材的选手非常难得。</p></li>
+<li><p>白衣韩国哥：强，全方位的。投篮准，不能放；突破放左边，人家就是能顶着进来上篮；进攻有条理，不勉强；下快攻速度快，我都不一定追得上。</p></li>
+<li><p>打过一次半场3V3的白人：那次周六早上全场前的3V3，是这半年打的强度最大的半场。对位的白人球员我完全防不住，扛着我的投篮导致我完全无法起跳，往里打的背身由于身体差距也是只能望洋兴叹。后来有个和我单挑过两局11分的白人，和这位哥们有些类似，但是没有远投，只用中距离和背打就连赢我两局。输的点在于省体力的三威胁投篮稳定性不足，也是敦促我加强该技术的动力。</p></li>
+<li><p>只出现过一次的白人巨星：在BU球场见过的扣篮最轻松的球员。一米九几的外线，那天看到的时候根本没认真打，抢篮板一点儿不跳。仅一球，一个体前变向衔接三步扣篮，举球过框带曲臂，那些个黑人球员也少有能完成的。我一度认为是NCAA校队私自溜出来打野的。</p></li>
+<li><p>出现过两次的2米白人：2米110公斤的外线球员。准，八成终结外线完成。有运球能力而没有速度，通过身体对抗和身高制造空间完成投篮。属于重型外线炮台。</p></li>
+<li><p>双色鞋的黑人：没有直接对位过。进攻节奏极其出色，三分撤步跳投非常流畅，个人进攻技巧野球翘楚。根据我对位类似黑人球员的感觉，他们的核心力量都非常好，撞一下跟撞上墙似的。但大部分的此类球员都不喜欢传导球，所谓传球都是奔着助攻去的，缺乏整体性的打球思路。</p></li>
+<li><p>半职业黑人：瘦高臂展长，见过三回。其貌不扬，但非常厉害，防守端的判断和下手准度出类拔萃。曾经在一场15分的比赛里完成两次转换球权的上篮切球和一次正面外线防守的生断快攻。进攻端的个人快攻终结能力很强。传球能力并没有体现。</p></li>
+<li><p>白衣黑人：性格友善，上肢强壮，终结多在外线。喜欢撤步跳投，但是弧度不高，命中率有却不稳定。他抗住我对抗后的跳投终结基本全看自己手感。上次对位时不知是不是先练了力量，篮下手感糟糕一个没进。防我进攻时脚步有些跟不上。</p></li>
+<li><p>暴躁黑人：老哥来得挺勤快，一周两三次。脾气非常暴躁，时常和人发生争执和口角。身体强壮，对位几乎所有防守者都有能力完成突破；上篮时收球的手臂如同螃蟹的钳子，跟哈登一样，犯规和加罚的概率很高。传球技巧和视野非常好，绝对的传球优先。弱电是投射，外线几乎没有威胁。他的传球能力是建立在强健的身体基础之上的，体格类似德隆威廉姆斯。</p></li>
+</ul>
+</section>
+<section id="个人训练" class="level2">
+<h2 class="anchored" data-anchor-id="个人训练">个人训练</h2>
+<p>我十分清楚自己参与篮球运动的短板：身体素质一般，缺乏对抗力量和吨位，运球意愿不足，高强度下动作稳定性不佳。具体反映到球场上，就是体能跟不上跑不动，防守内线吃力，运球稳定性差，比赛中投篮命中率下降。</p>
+<p>不想通过增重的方式提高对抗的前提下，更倾向提高肌肉的密度和可持续性。篮球的对抗讲究的是抗击打性，即高频率小力量的输出；这点和拳击有异曲同工之处。一场比赛并非通过单独一次举重式的绝对力量爆发而获胜，而是反复持续的有氧无氧切换，寻找全局层面的最优解。观看高水平运动员的训练，极少有大重量的器械锻炼，倒是充满了各种小肌肉群的小重量、多组数训练。这是在认识自己身体条件的基础之上为了特定的运动目标找到合适训练项目的过程。</p>
+<p>有了身体作为基础，才可能谈及其它技术层面的东西。目前所有的终结训练项目以及比赛中使用情况：</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 28%">
+<col style="width: 42%">
+<col style="width: 28%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>项目</th>
+<th>比赛使用频率</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>抛投</td>
+<td>常用</td>
+<td>大部分左手，右侧的左手抛投不稳定</td>
+</tr>
+<tr class="even">
+<td>左右勾手</td>
+<td>常用</td>
+<td>左手为主，原地对抗发力转身会有吃不住人的情况</td>
+</tr>
+<tr class="odd">
+<td>低手上篮</td>
+<td>常用</td>
+<td>右侧突破也是左手居多</td>
+</tr>
+<tr class="even">
+<td>顺步挑篮</td>
+<td>偶尔</td>
+<td>有对抗命中率不高</td>
+</tr>
+<tr class="odd">
+<td>正手反篮</td>
+<td>常用</td>
+<td>稳定</td>
+</tr>
+<tr class="even">
+<td>反手反篮</td>
+<td>极少</td>
+<td>因为两只手都是顺手，比赛几乎不用该动作</td>
+</tr>
+<tr class="odd">
+<td>转身上篮</td>
+<td>偶尔</td>
+<td>行进间使用不够熟练</td>
+</tr>
+<tr class="even">
+<td>欧洲步上篮</td>
+<td>极少</td>
+<td>吃膝盖和腿部力量</td>
+</tr>
+<tr class="odd">
+<td>体前绕球上篮</td>
+<td>极少</td>
+<td>对手部力量和大小有要求，很容易脱手</td>
+</tr>
+<tr class="even">
+<td>身后绕球上篮</td>
+<td>无</td>
+<td>训练偶尔练习</td>
+</tr>
+<tr class="odd">
+<td>背身跳投</td>
+<td>极少</td>
+<td>练习的时间不短，比赛中使用极少，因为缺少有防守人的感觉，并且落地平衡难以保证，很容易摔倒。</td>
+</tr>
+<tr class="even">
+<td>背身转身挑篮</td>
+<td>偶尔</td>
+<td>我的右腰外侧转身up &amp; under属于无师自通。然而完整的版本包括两侧共四个角度，有练过，但比赛中没有使用过。</td>
+</tr>
+<tr class="odd">
+<td>三威胁跳投</td>
+<td>偶尔</td>
+<td>软肋，举球动作速率和正常投篮不同；近半年有所进步</td>
+</tr>
+<tr class="even">
+<td>中距离左右急停</td>
+<td>极少</td>
+<td>左侧脚步调整慢，右侧发力会着急</td>
+</tr>
+<tr class="odd">
+<td>中距离正面急停</td>
+<td>极少</td>
+<td>练习稳定，但比赛中使用场景极少</td>
+</tr>
+<tr class="even">
+<td>中距离撤步跳投</td>
+<td>极少</td>
+<td>难度高，核心力量要求高</td>
+</tr>
+<tr class="odd">
+<td>绕掩护急停</td>
+<td>偶尔</td>
+<td>对脚步有要求</td>
+</tr>
+<tr class="even">
+<td>三分定点</td>
+<td>常用</td>
+<td>主要得分手段，稳定性不断提升</td>
+</tr>
+<tr class="odd">
+<td>三分接球投篮</td>
+<td>常用</td>
+<td>对传接球能力和脚步调整技术有要求，命中率不如定点</td>
+</tr>
+<tr class="even">
+<td>三分侧撤步</td>
+<td>极少</td>
+<td>难度高，命中率不稳定</td>
+</tr>
+<tr class="odd">
+<td>三分后撤步</td>
+<td>无</td>
+<td>难度极高，也不常练习</td>
+</tr>
+</tbody>
+</table>
+<p>整体上通过多次运球完成的终结效率都会下降，和克莱倒是有几分相像。个人常用动作里面三威胁的干拔是弱项，这个本该是最轻松的得分方式，反倒是我最不稳定的投篮技术。问题可能在于在做完低重心的原地晃动以后，举球抬重心出手的过程中下肢力量没有很好地传递到手上。一直在改进，取得了些许进步。另外一点，也是持续要提醒自己的一点，提高运球比重，增强运球对抗的信心。</p>
+<p>热身套餐经过这些年的打磨，已经形成了固定套路。行进间抛投似乎是个缺失的部分，可以考虑把升级第四级的投篮变成抛投。一套下来从拉伸到抛投12球、中距离跳投6球连进、罚球10球、三分50球，目前需要大概40分钟。三分50球有记录的自投自抢最高命中率是58%。FIBA三分线和美国常见的高中线有一定差别，投FIBA线有时候还是会感觉力量欠缺。</p>
+<p>篮球的个人技术十分琐碎，需要每个人自己根据需求不断打磨。而个人技术和团队意识又是两个截然不同的东西，很容易造成顾此失彼的问题。我关注到的近些年国内青少年篮球培训，全部都是个人技术训练，没有任何讲解和练习团队配合的部分。这样训练出来的少年，在类似路人王这种单挑比赛的加持下，会不会认为篮球更多是个个人项目而非团队项目？而在我看来，篮球的乐趣更多在于它的团队属性，这是个人体育项目所不能比拟的。在国内打球，许多孩子的技术挺不错，但是并不能称得上会打球，是因为对于场上空间和时间的理解太浅，全然在乎的只有运球的自身和唯一的防守者。然而大局观是个很玄乎的东西，更切实际的或许是移动意识的培养：要告诉球员，手里没球的时候同样可以制造威胁、做出贡献。</p>
+<p>好想打比赛啊。</p>
+
+
+</section>
+
+ ]]></description>
+  <category>sports</category>
+  <guid>https://henry2004y.github.io/posts/basketball/</guid>
+  <pubDate>Sun, 07 Jul 2024 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Basketball Court in Shenzhen</title>
+  <dc:creator>Hongyang Zhou</dc:creator>
+  <link>https://henry2004y.github.io/posts/basketball-court/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>在深圳找个合适的篮球场真是不容易。到了夏天太阳暴晒，无阴凉处五点以前基本上不用考虑。</p>
+<section id="福田附近" class="level2">
+<h2 class="anchored" data-anchor-id="福田附近">福田附近</h2>
+<ul>
+<li><p>景田村：步行7分钟，仅有一个半场，免费，人多。</p></li>
+<li><p>印力中心：在山姆，地铁2号线侨香，步行1km，距离24分钟。有部分阴凉，时常有培训。</p></li>
+<li><p>香蜜湖PW篮球公园：地铁9号线香梅，步行340m，距离15分钟。无阴凉。还有一家总店，离得很近，已经关门了。</p></li>
+<li><p>香蜜公园体育中心：地铁2号线侨香或者香梅北，步行800m，距离20分钟。收费散客10元，无阴凉。市政运动设施，维护良好。</p></li>
+<li><p>皇冠篮球场：在车公庙，地铁9号线下沙，步行1km，距离26分钟。</p></li>
+<li><p>深圳湾：2号线福田转11号线后海，步行1.1km，距离39分钟。去过一次，无阴凉，</p></li>
+<li><p>梅林Q-Park-V5：地铁9号线上梅林，步行1.5km，距离32分钟。</p></li>
+<li><p>红树西岸会所：一个小号室内空调全场，场地条件非常不错，仅提供包场，距离40分钟。</p></li>
+<li><p>宝安体育中心：传说中动作非常大的场地，距离50分钟。</p></li>
+</ul>
+
+
+</section>
+
+ ]]></description>
+  <category>sports</category>
+  <guid>https://henry2004y.github.io/posts/basketball-court/</guid>
+  <pubDate>Mon, 22 May 2023 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Comparison of Time-Frequency Transforms</title>
+  <dc:creator>Hongyang Zhou</dc:creator>
+  <link>https://henry2004y.github.io/posts/time-frequency-transform/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>Stefan Scholl made a nice comparison between different kinds of time-frequency transforms available: Fourier, Gabor, Morlet or Wigner. The paper on Arxiv is linked <a href="https://arxiv.org/pdf/2101.06707.pdf">here</a>. In this post, we try to recap the most important parts and attach some examples with codes.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 37%">
+<col style="width: 29%">
+<col style="width: 16%">
+<col style="width: 16%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Transform</th>
+<th style="text-align: left;">Time-Frequency Resolution</th>
+<th style="text-align: left;">Artifacts</th>
+<th style="text-align: left;">Application</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Short-Time Fourier (STFT) / Gabor</td>
+<td style="text-align: left;">poor</td>
+<td style="text-align: left;">no</td>
+<td style="text-align: left;">general purpose</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Continuous Wavelet (CWT)</td>
+<td style="text-align: left;">poor, frequency dependent</td>
+<td style="text-align: left;">no</td>
+<td style="text-align: left;">when variable time-frequency resolution required, e.g.&nbsp;audio</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Stockwell (S)</td>
+<td style="text-align: left;">poor, frequency dependent</td>
+<td style="text-align: left;">no</td>
+<td style="text-align: left;">when variable time-frequency resolution with a fixed phase alignment required, emphasizes higher frequencies</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Smoothed Pseudo Wigner-Ville (SPWVD)</td>
+<td style="text-align: left;">good</td>
+<td style="text-align: left;">sometimes</td>
+<td style="text-align: left;">general purpose, when high resolution required and some artifacts can be tolerated</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Wigner-Ville (WVD)</td>
+<td style="text-align: left;">excellent</td>
+<td style="text-align: left;">strong</td>
+<td style="text-align: left;">for simple signals or when artifacts can be tolerated</td>
+</tr>
+</tbody>
+</table>
+<section id="short-time-fourier-and-gabor-transform" class="level2">
+<h2 class="anchored" data-anchor-id="short-time-fourier-and-gabor-transform">Short-Time Fourier and Gabor Transform</h2>
+</section>
+<section id="wigner-ville-distribution" class="level2">
+<h2 class="anchored" data-anchor-id="wigner-ville-distribution">Wigner-Ville Distribution</h2>
+<p>The Wigner-Ville distribution (WVD) overcomes the limited resolution of the Fourier and wavelet based methods using an autocorrelation approach.</p>
+<p>The standard version of the autocorrelation function (ACF) considers the pointwise multiplication of a signal with a lagged version of itself and integrates the results over time. It is defined as <img src="https://latex.codecogs.com/png.latex?%0Ar_%7Bxx%7D(%5Ctau)%20=%20%5Cint_%7B-%5Cinfty%7D%5E%7B%5Cinfty%7Dx(t)x%5E%5Cast(t+%5Ctau)%5Cmathrm%7Bd%7Dt%0A"></p>
+<p>The standard ACF is only dependent on the lag <img src="https://latex.codecogs.com/png.latex?%5Ctau">, because time is integrated out of the result. The WVD uses a variation of the ACF, called the <em>instantaneous autocorrelation</em>, which omits the integration step. Thus time remains in the result. The instantaneous autocorrelation is therefore a two dimensional function, depending on <img src="https://latex.codecogs.com/png.latex?t"> and the lag <img src="https://latex.codecogs.com/png.latex?%5Ctau">: <img src="https://latex.codecogs.com/png.latex?%0AR_%7Bxx%7D(t,%20%5Ctau)%20=%20x(t+%5Cfrac%7B%5Ctau%7D%7B2%7D)x%5E%5Cast(t-%5Cfrac%7B%5Ctau%7D%7B2%7D)%0A"></p>
+<p>The WVD calculates the frequency content for each time step t by taking a Fourier transform of the instantaneous autocorrelation across the axis of the lag variable <img src="https://latex.codecogs.com/png.latex?%5Ctau"> for that given t <img src="https://latex.codecogs.com/png.latex?%0A%5Cbegin%7Baligned%7D%0AW(t,f)%20&amp;=%20%5Cint_%7B-%5Cinfty%7D%5E%7B%5Cinfty%7D%20R_%7Bxx%7D(t,%5Ctau)e%5E%7B-2%5Cpi%5C,i%5C,%5Ctau%7D%5Cmathrm%7Bd%7D%5Ctau%20%5C%5C%0A&amp;=%20%5Cint_%7B-%5Cinfty%7D%5E%7B%5Cinfty%7D%20x(t+%5Cfrac%7B%5Ctau%7D%7B2%7D)x%5E%5Cast(t-%5Cfrac%7B%5Ctau%7D%7B2%7D)e%5E%7B-2%5Cpi%5C,i%5C,%5Ctau%7D%5Cmathrm%7Bd%7D%5Ctau%0A%5Cend%7Baligned%7D%0A"></p>
+<p>The result is real-valued. This way of calculation is related to the fact, that the Fourier spectrum of a signal equals the Fourier transform of its ACF. The WVD offers very high resolution in both time and frequency, this is much finer than of the STFT.</p>
+<p>An important disadvantage of the WVD are the so-called <em>cross terms</em>. These are artifacts occurring in the result, if the input signal contains a mixture of several signal components. They stem from the fact, that the WVD is a quadratic (and therefore a non-linear) transform due to the way the instantaneous autocorrelation is calculated. The WVD of the superposition of two signals is <img src="https://latex.codecogs.com/png.latex?%0AW_%7Bx_1%20+%20x_2%7D%20=%20W_%7Bx_1%7D%20+%20W_%7Bx_2%7D%20+%202%5Cmathcal%7BR%7D%5C%7B%20W_%7Bx_1,x_2%7D%20%5C%7D%0A"> and may be dominated by the cross term <img src="https://latex.codecogs.com/png.latex?W_%7Bx_1,x_2%7D">, which may have twice the amplitude of the auto terms <img src="https://latex.codecogs.com/png.latex?W_%7Bx_1%7D"> and <img src="https://latex.codecogs.com/png.latex?W_%7Bx_2%7D">. Unfortunately, the occurrence of these cross terms limits the usefulness for many practical signals.</p>
+<p>The cross terms occur midway between the auto terms and often have an oscillatory (high-frequency) pattern. A method to reduce cross terms is to suppress the oscillating components by additional low-pass filtering in time and frequency. However, this suppression of cross terms comes at the expense of reduced resolution. This idea of additional cross term suppression leads to the more general formulation of time-frequency transforms called <em>Cohen’s class</em>. From Cohen’s class many different variants can be deduced, that basically differ in the way the low-pass filter is designed. A prominent one is the <em>smoothed pseudo Wigner-Ville distribution</em> (SPWVD). Other variants such as Choi-Williams, Margenau-Hill or Rihaczek can be found in literature, but often provide very similar results to the SPWVD for practical signals. The SPWVD is defined as the WVD filtered by two separate kernels <img src="https://latex.codecogs.com/png.latex?g(t)"> and <img src="https://latex.codecogs.com/png.latex?H(f)"> (need to be chosen prior to the transform), that smooth the WVD in frequency and time: <img src="https://latex.codecogs.com/png.latex?%0A%5Cmathrm%7BSPWVD%7D(t,f)%20=%20%5Cint_%7Bt_1%7D%5Cint_%7Bf_1%7D%20g(t-t_1)H(f-f_1)W(t_1,f_1)%5Cmathrm%7Bd%7Dt_1%5Cmathrm%7Bd%7Df_1%0A"></p>
+<p>Here is the code for comparing the different method using an analytical Doppler signal:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode julia code-with-copy"><code class="sourceCode julia"><span id="cb1-1"><span class="im" style="color: #00769E;
+background-color: null;
+font-style: inherit;">using</span> <span class="bu" style="color: null;
+background-color: null;
+font-style: inherit;">SignalAnalysis</span></span>
+<span id="cb1-2"><span class="im" style="color: #00769E;
+background-color: null;
+font-style: inherit;">using</span> <span class="bu" style="color: null;
+background-color: null;
+font-style: inherit;">SignalAnalysis.Units</span>: kHz, s</span>
+<span id="cb1-3"><span class="im" style="color: #00769E;
+background-color: null;
+font-style: inherit;">using</span> <span class="bu" style="color: null;
+background-color: null;
+font-style: inherit;">ContinuousWavelets</span></span>
+<span id="cb1-4"><span class="im" style="color: #00769E;
+background-color: null;
+font-style: inherit;">using</span> <span class="bu" style="color: null;
+background-color: null;
+font-style: inherit;">DSP</span>: pow2db</span>
+<span id="cb1-5"><span class="im" style="color: #00769E;
+background-color: null;
+font-style: inherit;">using</span> <span class="bu" style="color: null;
+background-color: null;
+font-style: inherit;">Wavelets</span>: testfunction</span>
+<span id="cb1-6"><span class="im" style="color: #00769E;
+background-color: null;
+font-style: inherit;">using</span> <span class="bu" style="color: null;
+background-color: null;
+font-style: inherit;">PyPlot</span></span>
+<span id="cb1-7"></span>
+<span id="cb1-8">n <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2048</span></span>
+<span id="cb1-9">fs <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1000</span>.</span>
+<span id="cb1-10">t <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">range</span>(<span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0</span>, n <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">/</span> fs, length<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span>n) <span class="co" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;"># 1kHz sampling rate</span></span>
+<span id="cb1-11">f <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">testfunction</span>(n, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Doppler"</span>)</span>
+<span id="cb1-12">x <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">signal</span>(f, fs)</span>
+<span id="cb1-13"></span>
+<span id="cb1-14">fig, axs <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> plt.<span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">subplots</span>(<span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">5</span>,<span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>; figsize<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span>(<span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">8</span>,<span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">10</span>), constrained_layout<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="cn" style="color: #8f5902;
+background-color: null;
+font-style: inherit;">true</span>, sharex<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="cn" style="color: #8f5902;
+background-color: null;
+font-style: inherit;">true</span>)</span>
+<span id="cb1-15"></span>
+<span id="cb1-16">axs[<span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>].<span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">plot</span>(t, x, label<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Doppler"</span>)</span>
+<span id="cb1-17"></span>
+<span id="cb1-18"><span class="co" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;"># STFT</span></span>
+<span id="cb1-19">y <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">tfd</span>(x, <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">Spectrogram</span>(nfft<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span><span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">^</span><span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">6</span>, noverlap<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span><span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">^</span><span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">5</span>, window<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span>hamming))</span>
+<span id="cb1-20">vmin, vmax <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">extrema</span>(y.power)</span>
+<span id="cb1-21"><span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">if</span> vmax <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">/</span> vmin <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">&gt;</span> <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1e4</span></span>
+<span id="cb1-22">   vmin <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> vmax <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">/</span> <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1e4</span></span>
+<span id="cb1-23"><span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">end</span></span>
+<span id="cb1-24">axs[<span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span>].<span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">pcolormesh</span>(y.time, y.freq, y.power;</span>
+<span id="cb1-25">   norm<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span>matplotlib.colors.<span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">LogNorm</span>(;vmin, vmax),</span>
+<span id="cb1-26">   cmap<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span>matplotlib.cm.inferno)</span>
+<span id="cb1-27"></span>
+<span id="cb1-28">c <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">wavelet</span>(<span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">Morlet</span>(<span class="cn" style="color: #8f5902;
+background-color: null;
+font-style: inherit;">π</span>), β<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span>)</span>
+<span id="cb1-29">res <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> ContinuousWavelets.<span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">cwt</span>(x, c)</span>
+<span id="cb1-30">res <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">abs</span>.(res<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">.^</span><span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span>)</span>
+<span id="cb1-31">freqs <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">getMeanFreq</span>(ContinuousWavelets.<span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">computeWavelets</span>(<span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">size</span>(res,<span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>), c)[<span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>])</span>
+<span id="cb1-32">freqs[<span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>] <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0</span></span>
+<span id="cb1-33"></span>
+<span id="cb1-34">vmax <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">maximum</span>(res)</span>
+<span id="cb1-35">vmin <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> vmax <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">/</span> <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1e4</span></span>
+<span id="cb1-36"></span>
+<span id="cb1-37">axs[<span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">3</span>].<span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">pcolormesh</span>(t, freqs, res<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">'</span>;</span>
+<span id="cb1-38">   norm<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span>matplotlib.colors.<span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">LogNorm</span>(;vmin, vmax),</span>
+<span id="cb1-39">   cmap<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span>matplotlib.cm.inferno)</span>
+<span id="cb1-40"></span>
+<span id="cb1-41"><span class="co" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;"># WVD</span></span>
+<span id="cb1-42">y <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">tfd</span>(x, <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">Wigner</span>())</span>
+<span id="cb1-43">@. y.power <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">abs</span>(y.power)</span>
+<span id="cb1-44">vmax <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">maximum</span>(y.power)</span>
+<span id="cb1-45">vmin <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> vmax <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">/</span> <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1e4</span></span>
+<span id="cb1-46"></span>
+<span id="cb1-47">axs[<span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">4</span>].<span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">pcolormesh</span>(y.time, y.freq, y.power;</span>
+<span id="cb1-48">   norm<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span>matplotlib.colors.<span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">LogNorm</span>(;vmin, vmax),</span>
+<span id="cb1-49">   cmap<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span>matplotlib.cm.inferno)</span>
+<span id="cb1-50"></span>
+<span id="cb1-51"><span class="co" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;"># SPWVD</span></span>
+<span id="cb1-52">y <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">tfd</span>(x, <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">Wigner</span>(nfft<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span><span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">^</span><span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">8</span>, smooth<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">10</span>, method<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=:</span>CM1980, window<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span>hamming))</span>
+<span id="cb1-53">@. y.power <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">abs</span>(y.power)</span>
+<span id="cb1-54"><span class="co" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">#[y.power[i] = eps() for i in eachindex(y.power) if y.power[i] == 0]</span></span>
+<span id="cb1-55">vmax <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">maximum</span>(y.power)</span>
+<span id="cb1-56">vmin <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> vmax <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">/</span> <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1e4</span></span>
+<span id="cb1-57">axs[<span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">5</span>].<span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">pcolormesh</span>(y.time, y.freq, y.power;</span>
+<span id="cb1-58">   norm<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span>matplotlib.colors.<span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">LogNorm</span>(;vmin, vmax),</span>
+<span id="cb1-59">   cmap<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span>matplotlib.cm.inferno)</span>
+<span id="cb1-60"></span>
+<span id="cb1-61">titles <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> (<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Signal"</span>, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"STFT"</span>, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"CWT"</span>, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"WVD"</span>, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"SPWVD"</span>)</span>
+<span id="cb1-62">ylabels <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> (<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"frequency [Hz]"</span>, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"frequency [Hz]"</span>, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"frequency [Hz]"</span>, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"frequency [Hz]"</span>)</span>
+<span id="cb1-63"></span>
+<span id="cb1-64"><span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">for</span> (i, ax) <span class="kw" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">in</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">enumerate</span>(axs)</span>
+<span id="cb1-65">   ax.<span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">set_title</span>(titles[i], fontsize<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"large"</span>)</span>
+<span id="cb1-66">   i <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">!=</span> <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">&amp;&amp;</span> ax.<span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">set_ylabel</span>(ylabels[i<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">-</span><span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>], fontsize<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"large"</span>)</span>
+<span id="cb1-67">   i <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">==</span> <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">&amp;&amp;</span> ax.<span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">legend</span>(loc<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"upper right"</span>)</span>
+<span id="cb1-68">   ax.xaxis.<span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">set_minor_locator</span>(matplotlib.ticker.<span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">AutoMinorLocator</span>())</span>
+<span id="cb1-69">   ax.yaxis.<span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">set_minor_locator</span>(matplotlib.ticker.<span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">AutoMinorLocator</span>())</span>
+<span id="cb1-70"><span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">end</span></span>
+<span id="cb1-71"></span>
+<span id="cb1-72">axs[<span class="kw" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">end</span>].<span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">set_xlabel</span>(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"time [s]"</span>, fontsize<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"large"</span>)</span></code></pre></div></div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://henry2004y.github.io/posts/time-frequency-transform/tfd_doppler_compare.png" class="img-fluid figure-img"></p>
+<figcaption>Comparison between different time-frequency transforms with an analytical signal of Doppler shift.</figcaption>
+</figure>
+</div>
+<p>Notes:</p>
+<ol type="1">
+<li>Many plot recipes automatically convert power to decibel. In MATLAB/Julia DSP, this is done via <code>pow2db</code>. However in many scientific domains people prefer powers, which is shown in the code above.</li>
+<li>The choice of colormap range usually requires some tweaks. Practically we can first choose the maximum value and let the minimum value be a function of the maximum so as to avoid extremely large scale differences and highlight the peaks.</li>
+<li>The continuous wavelet transform package in Julia is not mature. Many parameters in SignalAnalysis.jl are not documented.</li>
+</ol>
+
+
+</section>
+
+ ]]></description>
+  <category>math</category>
+  <guid>https://henry2004y.github.io/posts/time-frequency-transform/</guid>
+  <pubDate>Fri, 17 Mar 2023 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Profiling</title>
+  <dc:creator>Hongyang Zhou</dc:creator>
+  <link>https://henry2004y.github.io/posts/profiling/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>The Intel profiler VTune and Trace Analyzer are now bundled in the OneAPI toolkit. It works best for C/C++ codes, and decent for Fortran. I have some good time using the GUI interface for submitting parallel jobs, but sometimes it may be faster to utilize the command line interface.</p>
+<section id="installation" class="level2">
+<h2 class="anchored" data-anchor-id="installation">Installation</h2>
+<p>For large systems like Frontera, it is as easy as</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><span class="ex" style="color: null;
+background-color: null;
+font-style: inherit;">module</span> load oneapi</span>
+<span id="cb1-2"><span class="ex" style="color: null;
+background-color: null;
+font-style: inherit;">module</span> load vtune</span></code></pre></div></div>
+</section>
+<section id="collecting-vtune-data" class="level2">
+<h2 class="anchored" data-anchor-id="collecting-vtune-data">Collecting VTune Data</h2>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2" style="background: #f1f3f5;"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb2-1"><span class="ex" style="color: null;
+background-color: null;
+font-style: inherit;">ibrun</span> <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">-n</span> 4 vtune <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">-c</span> hotspots <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">-r</span> hotspots_base <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">--</span> ./heart_demo.base <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">-m</span> ../mesh_mid <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">-s</span> ../setup_mid.txt <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">-t</span> 10 <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">-i</span></span>
+<span id="cb2-2"><span class="ex" style="color: null;
+background-color: null;
+font-style: inherit;">ibrun</span> <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">-n</span> 4 vtune <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">-c</span> hpc-performance <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">-r</span> hpcperf_base <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">--</span> ./heart_demo.base <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">-m</span> ../mesh_mid <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">-s</span> ../setup_mid.txt <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">-t</span> 10 <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">-i</span></span>
+<span id="cb2-3"><span class="ex" style="color: null;
+background-color: null;
+font-style: inherit;">ibrun</span> <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">-n</span> 4 vtune <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">-c</span> threading <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">-r</span> threading_base <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">--</span> ./heart_demo.base <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">-m</span> ../mesh_mid <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">-s</span> ../setup_mid.txt <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">-t</span> 10 <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">-i</span></span></code></pre></div></div>
+<p>Note that in able to trigger backtracing to source codes, typically <code>-g</code> or debugging mode is required. Stack tracing should be enabled.</p>
+</section>
+<section id="analyzing-vtune-data" class="level2">
+<h2 class="anchored" data-anchor-id="analyzing-vtune-data">Analyzing VTune Data</h2>
+<p>VTune has a nice GUI that is typically named <code>vtune-gui</code>. We can open the generated profiling reports inside the GUI and check all kinds of metrics.</p>
+</section>
+<section id="trace-analyzer" class="level2">
+<h2 class="anchored" data-anchor-id="trace-analyzer">Trace Analyzer</h2>
+<p>This is Intel’s tool for improving MPI efficiency.</p>
+<section id="collecting-data" class="level3">
+<h3 class="anchored" data-anchor-id="collecting-data">Collecting Data</h3>
+<p>If we use Intel’s MPI library,</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3" style="background: #f1f3f5;"><pre class="sourceCode sh code-with-copy"><code class="sourceCode bash"><span id="cb3-1"><span class="ex" style="color: null;
+background-color: null;
+font-style: inherit;">mpirun</span> <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">-n</span> 16 <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">-trace</span> program.exe</span></code></pre></div></div>
+<p>For other MPI libraries, the corresponding dynamic library must be loaded. Note that OpenMPI is not compatible with Trace Analyzer.</p>
+</section>
+<section id="analyzing-tracer-data" class="level3">
+<h3 class="anchored" data-anchor-id="analyzing-tracer-data">Analyzing Tracer Data</h3>
+<p>Trace Analyzer also has a nice GUI.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4" style="background: #f1f3f5;"><pre class="sourceCode sh code-with-copy"><code class="sourceCode bash"><span id="cb4-1"><span class="ex" style="color: null;
+background-color: null;
+font-style: inherit;">traceanalyzer</span></span></code></pre></div></div>
+
+
+</section>
+</section>
+
+ ]]></description>
+  <category>programming</category>
+  <guid>https://henry2004y.github.io/posts/profiling/</guid>
+  <pubDate>Thu, 09 Feb 2023 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Haskell</title>
+  <dc:creator>Hongyang Zhou</dc:creator>
+  <link>https://henry2004y.github.io/posts/haskell/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>那天无意中发现Qusai练手写了一点的Haskell，想着这小子也挺与时俱进的嘛，终于不再整天抱着那Python了。但想想看我对于Haskell的了解也就停留在知道这是一门纯粹的函数式编程语言，觉得不行，还是得多了解一点，于是翻开了Haskell的维基，从最基础的开始学起。看完初级篇，觉得该教程写得非常出色。对于没有编程基础但是懂数学的人，我相信他们也能理解；对于我这种有点编程基础的人，它很快地能把你从主流的语言的使用习惯引导至Haskell独特的编程体系中。函数式编程的核心，是用类似迭代的写法代替循环。途中看着看着，觉得很多部分在Julia中也有类似的使用方法，于是就去查了一下Julia的维基，但并没有看见Julia借鉴了Haskell。这说明它们的这些特点都是学习自更古老的语言，比如Scheme，Lisp。</p>
+<p>切莫唯一门语言独尊。有偏向和选择是好的，出发点是目的，而不是为了技术而技术。</p>
+<p>我了解的用Haskell编写的最出名的软件是Pandoc，是一个Berkley哲学系的教授的作品。</p>
+
+
+
+ ]]></description>
+  <category>programming</category>
+  <guid>https://henry2004y.github.io/posts/haskell/</guid>
+  <pubDate>Thu, 09 Feb 2023 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>R Notes</title>
+  <dc:creator>Hongyang Zhou</dc:creator>
+  <link>https://henry2004y.github.io/posts/r/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>R is popular among statisticians and biologists. It is one of the most commonly used languages in data analysis.</p>
+<section id="basics" class="level2">
+<h2 class="anchored" data-anchor-id="basics">Basics</h2>
+<p>R’s basic syntax is C-like. There are a few special usages compared to other languages:</p>
+<ol type="1">
+<li><code>&lt;-</code> is R’s way to express assign a value to a variable. It can also direct the other way, i.e.&nbsp;<code>-&gt;</code>. Sometimes it is equivalent to <code>=</code>, but in some places only <code>&lt;-</code> is allowed. The recommended way is to use <code>&lt;-</code> and forget that equals is ever allowed.</li>
+<li><code>&lt;--</code> is R’s global assigner. It can set global variables in a local scope.</li>
+<li><code>c()</code> is for combine scalars into vectors.</li>
+<li><code>list()</code> is for creating a collection with multiple object types (similar to <code>tuple</code> in other languages).</li>
+<li>R’s vectorization is similar to MATLAB, but not strictly consistent. If you attempt to use a non-vectorized function on a vector, you will get warnings. <code>apply()</code> is like <code>map()</code> in Julia. There are more functions in the apply family.</li>
+<li>R uses one-based indexes (GREAT!).</li>
+<li>Integers in R are shown as e.g.&nbsp;<code>2L</code>. <code>3</code> is assumed to be the same as <code>3.0</code>, i.e.&nbsp;<code>numeric</code>.</li>
+<li>Terminating R expressions: R doesn’t need semicolons to end a line of code (while it’s possible to put multiple commands on a single line separated by semicolons, you don’t see that very often). Instead, R uses line breaks (i.e., new line characters) to determine when an expression has ended.</li>
+<li>Last but not least, R is a case-sensitive language, consistent with the trend in most modern languages.</li>
+</ol>
+</section>
+<section id="popular-packages" class="level2">
+<h2 class="anchored" data-anchor-id="popular-packages">Popular Packages</h2>
+<ul>
+<li><code>ggplot2</code>: grammar of graphics. The most famous package in the R community.</li>
+</ul>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">library</span>(ggplot2)</span>
+<span id="cb1-2"></span>
+<span id="cb1-3"><span class="co" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;"># Delete the points outside the limits</span></span>
+<span id="cb1-4">g <span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">+</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">xlim</span>(<span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">c</span>(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0.1</span>)) <span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">+</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">ylim</span>(<span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">c</span>(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1000000</span>))</span>
+<span id="cb1-5"><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">ggplot</span>(midwest, <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">aes</span>(<span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">x=</span>area, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">y=</span>poptotal)) <span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">+</span> </span>
+<span id="cb1-6">  <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">geom_point</span>(<span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">col=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"steelblue"</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">size=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">3</span>) <span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">+</span> <span class="co" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;"># Add scatter points</span></span>
+<span id="cb1-7">  <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">geom_smooth</span>(<span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">method=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"lm"</span>) <span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">+</span> <span class="co" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;"># Add smoothing layer with a linear model "lm"</span></span>
+<span id="cb1-8">  <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">coord_cartesian</span>(<span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">xlim=</span><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">c</span>(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0</span>,<span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0.1</span>), <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">ylim=</span><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">c</span>(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1000000</span>)) <span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">+</span> <span class="co" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;"># Zoom in</span></span>
+<span id="cb1-9">  <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">labs</span>(<span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">title=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Area Vs Population"</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">subtitle=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"From midwest dataset"</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">y=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Population"</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">x=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Area"</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">caption=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Midwest Demographics"</span>) <span class="co" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;"># Add titles and axis labels</span></span></code></pre></div></div>
+<ul>
+<li><code>tidyverse</code>: providing a complete and consistent set of tools for working with functions and vectors.</li>
+</ul>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">library</span>(purrr)</span>
+<span id="cb2-2"></span>
+<span id="cb2-3">mtcars <span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">|&gt;</span> </span>
+<span id="cb2-4">  <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">split</span>(mtcars<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">$</span>cyl) <span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">|&gt;</span>  <span class="co" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;"># from base R</span></span>
+<span id="cb2-5">  <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">map</span>(\(df) <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">lm</span>(mpg <span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">~</span> wt, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">data =</span> df)) <span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">|&gt;</span> </span>
+<span id="cb2-6">  <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">map</span>(summary) <span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">%&gt;%</span></span>
+<span id="cb2-7">  <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">map_dbl</span>(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"r.squared"</span>)</span>
+<span id="cb2-8"><span class="co" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">#&gt;         4         6         8 </span></span>
+<span id="cb2-9"><span class="co" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">#&gt; 0.5086326 0.4645102 0.4229655</span></span></code></pre></div></div>
+<p>This example illustrates some of the advantages of purrr functions over the equivalents in base R:</p>
+<ul>
+<li><p>The first argument is always the data, so purrr works naturally with the pipe.</p></li>
+<li><p>All purrr functions are type-stable. They always return the advertised output type (map() returns lists; map_dbl() returns double vectors), or they throw an error.</p></li>
+<li><p>All <code>map()</code> functions accept functions (named, anonymous, and lambda), character vector (used to extract components by name), or numeric vectors (used to extract by position).</p></li>
+</ul>
+</section>
+<section id="advanced-r" class="level2">
+<h2 class="anchored" data-anchor-id="advanced-r">Advanced R</h2>
+<p>The tricks are more-or-less similar to MATLAB and Python, such as vectorization, lazy evaluation, and integrating faster languages like C++. See more in <a href="https://adv-r.hadley.nz/index.html">Advanced R</a>.</p>
+
+
+</section>
+
+ ]]></description>
+  <category>programming</category>
+  <guid>https://henry2004y.github.io/posts/r/</guid>
+  <pubDate>Fri, 06 Jan 2023 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Nushell</title>
+  <dc:creator>Hongyang Zhou</dc:creator>
+  <link>https://henry2004y.github.io/posts/nushell/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>I am glad to see the evolving of modern shells. I enjoy using zsh, but now there are even fancier ones: <a href="https://www.nushell.sh/">nushell</a>. It highlights three features:</p>
+<ul>
+<li>cross-platform: works on Linux, MacOS, and Windows</li>
+<li>everything is data: Nu pipelines use structured data so you can safely select, filter, and sort the same way every time. Stop parsing strings and start solving problems.</li>
+<li>extensibility: it’s easy to extend Nu using a powerful plugin system.</li>
+</ul>
+<section id="more-than-a-shell" class="level2">
+<h2 class="anchored" data-anchor-id="more-than-a-shell">More than a shell</h2>
+<p>From what I can tell by reading the documentation, scripting in nu is like programming in a compiled language. The developers of nu are ambitious: they want to incorporate some parts of data processing into a shell, but the question is, is it worth to rely on a shell language instead of a more powerful language for data analysis?</p>
+<p>Anyway, it already feels like an exciting CLI tool to use. And it is written in Rust!</p>
+</section>
+<section id="prompt" class="level2">
+<h2 class="anchored" data-anchor-id="prompt">Prompt</h2>
+<p>Prompt is what you see when you type a command. It can show a lot of useful tips, saving your time and making user experience smooth and pleasant. <a href="https://github.com/starship/starship">starship</a> is a shell prompt written also in Rust that works smoothly with nushell.</p>
+
+
+</section>
+
+ ]]></description>
+  <category>software</category>
+  <guid>https://henry2004y.github.io/posts/nushell/</guid>
+  <pubDate>Sun, 25 Sep 2022 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Experiment Design</title>
+  <dc:creator>Hongyang Zhou</dc:creator>
+  <link>https://henry2004y.github.io/posts/experiment/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>Any successful experiment requires careful design beforehand. There are systematic methods for ensuring the validity of test results.</p>
+<section id="control-groups" class="level2">
+<h2 class="anchored" data-anchor-id="control-groups">Control Groups</h2>
+<p>To reduce variables in any type of experiment, it is recommended to include both positive and negative controls in the experimental design. <em>Negative controls</em> are particular samples included in the experiment that are treated the same as all the others but are not expected to change from any variable in the experiment. The <em>positive control</em> sample will show an expected result, helping the scientist understand that the experiment was performed properly.</p>
+</section>
+<section id="statistics-significance" class="level2">
+<h2 class="anchored" data-anchor-id="statistics-significance">Statistics Significance</h2>
+<p>We do not want standalone samples for proving the assumptions: in practice we would aim for increasing the number of samples to improve te statistical significance of our results.</p>
+
+
+</section>
+
+ ]]></description>
+  <category>science</category>
+  <guid>https://henry2004y.github.io/posts/experiment/</guid>
+  <pubDate>Sat, 20 Aug 2022 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Matplotlib</title>
+  <dc:creator>Hongyang Zhou</dc:creator>
+  <link>https://henry2004y.github.io/posts/matplotlib/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>Matplotlib is a great library, but there are still issues. Over 20 years of development and 3 major version releases, Matplotlib has evolved into a giant library.</p>
+<section id="stepping-through-versions" class="level2">
+<h2 class="anchored" data-anchor-id="stepping-through-versions">Stepping Through Versions</h2>
+</section>
+<section id="calling-from-julia" class="level2">
+<h2 class="anchored" data-anchor-id="calling-from-julia">Calling from Julia</h2>
+</section>
+<section id="issues" class="level2">
+<h2 class="anchored" data-anchor-id="issues">Issues</h2>
+<section id="backend-support" class="level3">
+<h3 class="anchored" data-anchor-id="backend-support">Backend Support</h3>
+<p>Matplotlib comes with a bunch of <a href="https://matplotlib.org/3.5.0/users/explain/backends.html">backend</a> graphic support. Different backends come with different dependencies, which may or may not work on your machine. However, most of the users only use 1 or 2 of them. Nowadays the Tk backend works pretty well and is available everywhere. In practice as a 3rd party tool developer we may just use it (or the Agg backend for non-interactive code) and drop support for all of the other backends (which complicate the code a lot for not much benefit).</p>
+</section>
+<section id="ticks-and-labels" class="level3">
+<h3 class="anchored" data-anchor-id="ticks-and-labels">Ticks And Labels</h3>
+<p>These are some annoying little stuff that frequently show undesired behaviors here and there. There are two key concepts/classes: <code>Locator</code> and <code>Formatter</code>. <code>Locator</code> controls where the ticks are drawed, whereas <code>Formatter</code> decides the label formats. For example, sometimes the <a href="https://github.com/matplotlib/matplotlib/issues/18757">labels will overlap with each other</a>; sometimes the default format is really not what you want, so you need to tweak it carefully.</p>
+</section>
+<section id="subfigures" class="level3">
+<h3 class="anchored" data-anchor-id="subfigures">Subfigures</h3>
+<p>Subfigures are considered as experimental as of Matplotlib v3.5. I happened to discover a bug related to the callback methods of <code>quiver</code> that will be fixed in v3.5.2.</p>
+
+
+</section>
+</section>
+
+ ]]></description>
+  <category>software</category>
+  <guid>https://henry2004y.github.io/posts/matplotlib/</guid>
+  <pubDate>Sun, 22 May 2022 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Practical Tricks in Signal Processing</title>
+  <dc:creator>Hongyang Zhou</dc:creator>
+  <link>https://henry2004y.github.io/posts/signal-processing/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<section id="smoothing" class="level2">
+<h2 class="anchored" data-anchor-id="smoothing">Smoothing</h2>
+<p>Select the best smoothing methods that works for your data. Start from simple methods first.</p>
+<p>Modified from <a href="https://www.adinstruments.com/support/knowledge-base/what-are-advantages-and-disadvantages-various-smoothing-functions-available">ADINSTRUMENTS</a>:</p>
+<ul>
+<li>Moving box averaging: rectangular window (“boxcar”) averaged value, where each point has equal weighting.
+<ul>
+<li>simplest</li>
+<li>fast even for very large window widths</li>
+</ul></li>
+<li>Median filter: the median filter sorts the data values in the window around each sample point and returns the middle value.
+<ul>
+<li>computation time <img src="https://latex.codecogs.com/png.latex?%5Cmathcal%7BO%7D(n%5Clog%7B%7Dn">, where n is the window width</li>
+<li>effectively removes impulsive spikes from signals</li>
+<li>It is recommended that a window width no larger than necessary is used.</li>
+</ul></li>
+<li>Triangular (Bartlett) window: triangular (Bartlett) weighting of the data points in the moving window which generates the smoothed values. With a triangular window the points in the middle of the window matter more, and the weighting decreases to zero going out towards the edges of the window.
+<ul>
+<li>reduces the effects of aliasing, and is often a good replacement for a traditional moving average.</li>
+<li>faster than Savitzky–Golay smoothing, because computation time is independent of the window width. However Savitzky–Golay has the advantage that the amplitude of some high frequency components will be better preserved.</li>
+</ul></li>
+<li>Savitzky-Golay: fits a polynomial in a window of points around each sample point, using least squares fitting.
+<ul>
+<li>the degree of the fitted polynomial is usually between 2 to 6</li>
+<li>computation time proportional to window width</li>
+<li>has the advantage of preserving the area, position and width of peaks.</li>
+<li>When data peaks are defined by only a few points, the Savitzky–Golay method flattens peaks less than moving average/triangular smoothing with the same window width.</li>
+</ul></li>
+</ul>
+</section>
+<section id="filtering" class="level2">
+<h2 class="anchored" data-anchor-id="filtering">Filtering</h2>
+<p>Filtering is critical in signal analysis. Real data consist of signals of various frequencies, and we need to separate the them out. There are two basic classes of filters: the finite impulse response (FIR) filters, and the infinite impulse response (IIR) filters.</p>
+<p>Unlike what I thought originally, filters are not all based on Fourier transform.</p>
+<section id="high-pass-filter" class="level3">
+<h3 class="anchored" data-anchor-id="high-pass-filter">High Pass Filter</h3>
+<ul>
+<li>Often requires odd number of coefficients for the window. <a href="https://dsp.stackexchange.com/questions/18413/why-the-number-of-filter-coefficients-in-fir-filter-has-to-be-an-odd-number">StackOverflow</a></li>
+</ul>
+<p>For example, in the <a href="https://docs.juliadsp.org/latest/contents/">DSP.jl</a> package,</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode julia code-with-copy"><code class="sourceCode julia"><span id="cb1-1">fs <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2.0</span> <span class="co" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;"># sampling rate, [Hz]</span></span>
+<span id="cb1-2">responsetype <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">Highpass</span>(<span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0.1</span>; fs)</span>
+<span id="cb1-3">designmethod <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">FIRWindow</span>(<span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">hanning</span>(<span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">63</span>)) <span class="co" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;"># high pass requires odd number FIR coeffcients</span></span>
+<span id="cb1-4">data_high <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">filt</span>(<span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">digitalfilter</span>(responsetype, designmethod), data)</span></code></pre></div></div>
+<p>In practice, usually what I need is an undistorted filter with fewer parameters. In that case, we may consider IIRs such as <code>Butterworth(n)</code>, where <code>n</code> is the filter order, and apply the filter twice (with the function commonly named as <code>filtfilt</code>) to cancel the delays. See Caveats for more discussions.</p>
+</section>
+<section id="low-pass-filter" class="level3">
+<h3 class="anchored" data-anchor-id="low-pass-filter">Low Pass Filter</h3>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2" style="background: #f1f3f5;"><pre class="sourceCode julia code-with-copy"><code class="sourceCode julia"><span id="cb2-1">responsetype <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">Lowpass</span>(<span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1.0</span>; fs)</span></code></pre></div></div>
+</section>
+<section id="band-pass-filter" class="level3">
+<h3 class="anchored" data-anchor-id="band-pass-filter">Band Pass Filter</h3>
+<p>A combination of high pass and low pass filterings.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3" style="background: #f1f3f5;"><pre class="sourceCode julia code-with-copy"><code class="sourceCode julia"><span id="cb3-1">responsetype <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">Bandpass</span>(<span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0.1</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0.5</span>; fs)</span></code></pre></div></div>
+</section>
+</section>
+<section id="ordering-of-steps" class="level2">
+<h2 class="anchored" data-anchor-id="ordering-of-steps">Ordering of Steps</h2>
+<p>Smoothing is essentially one kind of low pass filterings. In practice, it is often better to</p>
+<ol type="1">
+<li>First demeaning (0th order) or detrending (1st order) with some kind of smoothers.</li>
+<li>Then filtering the data in the band of interest.</li>
+</ol>
+</section>
+<section id="caveats" class="level2">
+<h2 class="anchored" data-anchor-id="caveats">Caveats</h2>
+<p>Once when I checked the outputs from my low-pass filter, I noticed a phase shift with <code>filt</code>. Dr.&nbsp;Markus Kuhn explained the reason:</p>
+<blockquote class="blockquote">
+<p>The <code>filt</code> function applies a causal filter, i.e.&nbsp;one that cannot look into the future (a prerequisite for real-time processing). Therefore it can only react to its input with some delay –&gt; phase shift. However there is a simple trick: applying such a filter twice on a signal that is already completely available in memory, once in <em>forward</em> direction, and once in <em>backward</em> direction, causes these delays to cancel each other out. The <code>filtfilt</code> function does exactly that for you. But keep in mind that it does apply the filter twice, i.e.&nbsp;it will double the filter order (make its transition steeper). The result is a non-causal filter (output samples will be affected by “future” input samples).</p>
+<p>Other methods to obtain non-causal filters exist, for example filtering in the frequency domain, i.e.&nbsp;pad the signal, apply the FFT, attenuate some frequencies as desired, and then apply the inverse FFT and remove the padding (and boundary effects).If you use that method, never forget that the discrete Fourier transform operates always on a single period of a periodic signal, i.e.&nbsp;its last and first sample are neighbours. Hence the need for padding to separate them. The padding width should be at least the length of the impulse response of your filter.</p>
+</blockquote>
+
+
+</section>
+
+ ]]></description>
+  <category>math</category>
+  <guid>https://henry2004y.github.io/posts/signal-processing/</guid>
+  <pubDate>Fri, 01 Apr 2022 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Rust</title>
+  <dc:creator>Hongyang Zhou</dc:creator>
+  <link>https://henry2004y.github.io/posts/rust/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p><a href="https://www.rust-lang.org/">Rust</a>是我一直想了解的语言；唯一的障碍可能就是即使会了一些Rust，短期内看不到哪里能够实际用上。然而学习一门新东西，并不总能立刻看到用途的。</p>
+<section id="入门" class="level2">
+<h2 class="anchored" data-anchor-id="入门">入门</h2>
+<p>官方的一本书和一套练习册足够好，不需要再去找第三方资料了。</p>
+<section id="安装和运行" class="level3">
+<h3 class="anchored" data-anchor-id="安装和运行">安装和运行</h3>
+<ul>
+<li>异常丝滑，这是传统C/C++生态圈无法比拟的。</li>
+<li>Hello world可执行文件只有几兆，匹敌所有编译语言。</li>
+<li>所有依赖统一由Cargo管理，不存在找不到的问题。</li>
+<li>Cargo自带了编译和运行功能，相当于集成了Make。</li>
+</ul>
+</section>
+<section id="core-features" class="level3">
+<h3 class="anchored" data-anchor-id="core-features">Core features</h3>
+<ul>
+<li>Rust has a <em>strong, static type system</em>. However, it also has <em>type inference</em>. Every type must be known at compile time.</li>
+<li>Rust allows shadowing of variables.</li>
+<li>Ownership is a key concept to the language.
+<ul>
+<li>Each value in Rust has a variable that’s called its owner.</li>
+<li>There can only be one owner at a time.</li>
+<li>When the owner goes out of scope, the value will be dropped.</li>
+</ul></li>
+<li>Zero-based indexing.</li>
+<li>In function signatures, you must declare the type of each parameter.</li>
+<li>Distinguished expression and statement.</li>
+<li>Rust will never automatically create “deep” copies of data.</li>
+<li>References (&amp;) refer to some value without taking ownership of it.
+<ul>
+<li>At any given time, you can have either one mutable reference or any number of immutable references.</li>
+<li>References must always be valid.</li>
+</ul></li>
+<li>Rust deliberately avoids the concept of <em>null</em> for safety.</li>
+<li>Traits are Rust’s way of doing generic programming.</li>
+<li>Matches are <em>exhaustive</em>: we must exhaust every last possibility in order for that code to be valid.</li>
+<li>Iterators</li>
+<li>Closures</li>
+<li>Automatic referencing and dereferencing, so the equivalent of <code>-&gt;</code> operator in C++ is not needed.</li>
+<li>Lifetimes
+<ul>
+<li>Elision rules:
+<ol type="1">
+<li>Each parameter that is a reference gets its own lifetime parameter.</li>
+<li>If there is exactly one input lifetime parameters, that lifetime is assigned to all output lifetime parameters.</li>
+<li>If there are multiple input lifetime parameters, but one of them is &amp;self or &amp;mut self because this is a method, the lifetime of self is assgiend to all output lifetime parameters.</li>
+</ol></li>
+</ul></li>
+</ul>
+</section>
+<section id="recommended-convention" class="level3">
+<h3 class="anchored" data-anchor-id="recommended-convention">Recommended convention</h3>
+<ul>
+<li>All whitespaces, no tags.</li>
+<li>Whitespace between curly braces.</li>
+<li>Opening curly brace on the same line.</li>
+<li>All uppercase with underscores between words for constants.</li>
+<li>Snake case for function and variable names.</li>
+<li>Specify the parent module when calling the function to make it clear that the function isn’t locally defined.</li>
+<li>Specify the full path when bringing in structs, enums, and other items with <code>use</code>.</li>
+<li>CamelCase for types.</li>
+</ul>
+</section>
+</section>
+<section id="项目" class="level2">
+<h2 class="anchored" data-anchor-id="项目">项目</h2>
+<p>项目和语言之间是相辅相成的关系：快速搭建的、成熟的项目框架是语言成熟落地的标志。</p>
+<section id="plotters" class="level3">
+<h3 class="anchored" data-anchor-id="plotters">plotters</h3>
+<p>官方绘图库，自己吹得天花乱坠，仍在开发阶段。但值得关注。</p>
+</section>
+<section id="tauri" class="level3">
+<h3 class="anchored" data-anchor-id="tauri">Tauri</h3>
+<p>这几年采用网络技术开发桌面应用的Electron项目很火，包括我经常使用的Visual Studio Code在内很多大项目都是基于Electron框架开发的。而基于Rust从零开始开发的跨平台竞品<a href="https://github.com/tauri-apps/tauri">Tauri</a>，能把Linux版本的installer大小砍到1/12，内存使用砍到1/2.5，启动时间砍到1/2。所有的新东西诞生的目的就是为了弥补前一代的缺陷，包括Rust本身也一样。基于一个基本想法，带领一个技术潮流。我愿意看到更多Rust项目挑战存在几十年的C++生态圈。</p>
+</section>
+</section>
+<section id="个人体验" class="level2">
+<h2 class="anchored" data-anchor-id="个人体验">个人体验</h2>
+<p>这套关于堆上面的拥有和变量借贷的逻辑一开始需要一段时间适应，但适应了以后会觉得事情本该如此。回想多少次因为莫名其妙的内存问题导致的segmentation fault，Rust诞生的初衷，就是再也不想在运行时看到这些错误了。</p>
+<p>Rust的type inference和Julia的师出同门，和C++的<code>auto</code>也类似。而更进一步，Rust中绝大部分时候变量的lifetime也是inferred,而Julia中是garbage collected，C++中则全是程序员的责任。在某些情况下，Rust compiler需要程序员帮忙才能分析出输入输出的lifetime，这就引入了大部分别的语言没有的lifetime annotations。</p>
+<p>我扫了一眼Rust的2021中文年度报告，至少在工业界，Rust的普及程度远高于Julia，并且思考下来目前为止由于缺乏静态编译能力，Julia没有任何可能超越Rust。坦诚地说，如果我同时精通二者，我会选择Rust作为核心库的创建基础，而Julia作为前端封装的部分替代Python的功能。</p>
+<p>从Python和JIT技术的一路演化中我们了解到，目前的编译器对于底层和上层的接口处的优化几乎是无能为力的——这也是为什么Chris曾经花了很大篇幅试图说明为什么Numba注定会是个失败的项目。我看到了一种未来的可能性，就是在编译器的IR部分打通语言之间的界限，让跨语言的优化成为可能。</p>
+<p>张汉东,2021年Rust年度报告的作者，写道： &gt; Rust的出现并不是要你去用它重写一切，而是希望你可以用它创造新的未来。 &gt; We choose to use Rust, not because it is easy, but because it is hard, because that goal will serve to organize and measure the best of our energies and skills, because that challenge is one that we are willing to accept, one we are unwilling to postpone, and one which we intend to win, and the others, too.</p>
+
+
+</section>
+
+ ]]></description>
+  <category>programming</category>
+  <guid>https://henry2004y.github.io/posts/rust/</guid>
+  <pubDate>Tue, 25 Jan 2022 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>瑞典游记</title>
+  <dc:creator>Hongyang Zhou</dc:creator>
+  <link>https://henry2004y.github.io/posts/sweden/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<section id="uppsala" class="level2">
+<h2 class="anchored" data-anchor-id="uppsala">Uppsala</h2>
+<p>瑞典，北境上的富庶王国。第一次踏上欧洲的领土，竟然是飞越了大西洋，途径冰岛，来到了波罗的海之旁。 波士顿到雷克雅未克的航班上，邻座左边是个美国老太太，右边是个印度小哥。老太太和三个朋友计划到冰岛旅行一星期，一路上神采飞扬的样子。她是个妇产科的护士，特别热情而耐心地跟我俩唠嗑，那种与生俱来的亲切感让人觉得特别温馨。我小睡的时候座椅靠背一直是打直的，她在一旁轻轻敲我的胳膊，告诉我可以试着把靠背放下去一点，说罢还自嘲老是像个母亲般唠叨。我跟她说我第一次出来开会，要做个海报展示，她听后连忙鼓励我说一定没问题，生怕我紧张。这些自然的反应，真是慈爱的天性。右手侧靠窗的印度博士，在斯德哥尔摩当生物研究员，刚在波士顿开完一周会，坐飞机赶回瑞典的家里：一位当药剂师的妻子和两岁的女儿在等他。他说早年很幸运到意大利交换，然后又在瑞典完成了博士学位，之后就选择在瑞典继续工作了下来。他恰巧和我完全同一趟航班，飞机到达冰岛又晚点了一小时，下趟的起飞时间有些赶，于是就有了我俩一路小跑带插队的入境找登机口的经历。奋斗在海外的印度人，跟我们中国人是多么相像。下飞机的时候，老太太在后面连声吆喝：“有人要赶飞机啦，麻烦前面的各位让一让！”看我俩往前挤到几乎看不见，又补上一句“祝你们好运”。到了登机口，平抚了下呼吸，印度小哥不禁赞叹怎么会有这么友善的女士。是啊，这么美妙的事。 到达瑞典是清晨，小雨初霁，大地如新。坐着火车18分钟就到了Uppsala，路上广袤的草场，时不时的牛群和马群，还在个桥洞口见识到了一辆真正的马车。凭着手机仅剩的10%的电，辨识着不认识的瑞典文字，八点摸到了下榻的酒店。来的太早，先前的房客还没退房，空屋子都没收拾出来。俊朗的瑞典哥们大手一挥：“咱这儿有早点，坐着喝杯咖啡上上网，过一阵再来问。”饿了一晚上饥肠辘辘的我，就这么厚脸皮地吃起了瑞典宾馆里的丰盛早餐。 单人间着实小，却是什么都不缺。困顿的我倒头就睡，醒来已是周日的下午五点半。窗外的这阳光灿烂得，就像三四点的安娜堡。出去逛逛，补上一餐。这20万人的小城，走出去十分钟就让我碰上一间写着中文的中国餐馆。服务生一听就是个北京口音，坐下思忖半天点上一盘孜然牛肉和一份蛋炒面，那滋味比之国内都不逞多让。</p>
+<p>为什么我觉得乌普萨拉如此亲切？可能是Hannes Alfvén的缘故。这位等离子体届迄今为止唯一的诺贝尔奖获得者，就是在这里学艺成长的。从镇上一路走到学校，跨过车站，越过小河，有种林间漫步的童话感。学校在山上，而小镇在山下，这种层次感很容易产生高山仰止之意。</p>
+<p>MOP外磁层会议期间的一天晚上，在我们白天开会的阶梯教室里有一场面向公众的科普论坛。瑞典民众的科学素养之高令我叹服，问出的问题都是基于基本理性和逻辑思考的。Fran的耐心解答和手舞足蹈般的演示也让我看到业内顶级科学家把复杂问题简单化的功力。讲解木星的电流片时，那个经典的芭蕾舞裙䙓动作令我印象深刻。作为行业内的女性科学家三巨头之一，Fran在两年后得到了AGU的终身成就奖，也是当之无愧。</p>
+<p>周四的晚上，在城堡里举行的晚宴。这是我第一次切身走近欧洲的古堡，作为曾经乌普萨拉领主俯瞰领地的至高点，真有一览众山小之感。毕竟是我第一次参加学术会议的晚宴，在城堡门口等待的时候我既兴奋又紧张。在楼梯间便开始供应香槟，可能是酒会的常规开胃酒。进入正厅，五排长桌依次排开，嘉宾们依序入座，服务员列着队入场，为宾客们收起香槟的小高脚杯，斟起白葡萄酒并端来了前菜。大概记得是海鲜配一些蔬菜，味道一般。换至主菜，又给每人配了一支新杯子，倒了红葡萄酒，配上牛排，本就不大的桌子上一时间已然摆满了各式玻璃杯。然而，这还没完，点心环节竟然还有类似XO一样的洋酒，让我对于Banquet大大增涨了见识。Camilla, Yash和我坐在一起，附近还有一位泰国女生和英国女生，这样有跨度的组合借着酒兴让交流变得更有意思。原来Yash毕业于印度一家私立的理工学校，外公曾是一州的省长，父母如今都在新加坡工作。他来到美国读航天工程硕士前曾经在印度的航空公司实习过，对公司里的摸鱼文化深恶痛绝。</p>
+<p>Uppsala真就是一个很小的地方，估计从城市一头走到另一头也用不了一个小时。学校在山上，城镇在山脚下，还有条护城河一路延伸过来。教堂、市集、车站、居民区，分得很是清楚。每天从车站旁的酒店走到空间研究所，穿过车站广场，走过商业街，跨国河转角走入公园，然后沿着足球场旁山径的小道穿梭十分钟就到了大楼前；亦或者步履沉重的时候，坐着公交车盘旋上下，约莫十五分钟就能从车站直到楼前。这里的风貌总让人产生时空交隔的错觉，一瞬间你在十六世纪，下个瞬间又来到了二十一世纪。在芬兰博后期间遇到了Andreas，正是在这里学习、成长，如今又回到了那个地方。从各个角度Uppsala都称不上繁华，但四处都有着生机和活力。</p>
+<p>会议周三的下午有个集体出游的活动，驱车半小时来到附近一处古代战争遗迹，但我瞧了半天也没看出什么大阵仗。Tamas他们这群老家伙们显然也不是奔着旅游来的，而是为了那鲜扎啤酒。彼时我还未能领会酒的重大意义：这世界三大饮品，咖啡、茶与酒，贯穿了多少的人生一世。</p>
+<section id="mop会议纪事" class="level3">
+<h3 class="anchored" data-anchor-id="mop会议纪事">MOP会议纪事</h3>
+<p>Yash的首次演讲，以及德国老学者完全听不懂的问题；</p>
+<p>校外首次海报展示，以及贾老师“宿敌”的礼貌问候；</p>
+<p>旁边一位做Titan研究的美国小哥。</p>
+</section>
+</section>
+<section id="stockholm" class="level2">
+<h2 class="anchored" data-anchor-id="stockholm">Stockholm</h2>
+<p>有幸参与一个在斯德哥尔摩举行的有关波动的系列讲座，同时第一次踏进世界名城斯德哥尔摩。关于这座城市，我知道些什么？斯德哥尔摩综合征、诺贝尔奖、北欧最大城市、寥寥几点。疫情一波一波，斯德哥尔摩却几乎一切如常。</p>
+<p>在各种层次上，斯德哥尔摩都是一座大城市：发达的公共交通，百万加的人口，标志性的建筑群，享誉世界的学府。在赫尔辛基待了一年走进斯德哥尔摩，如我所料般，想是走入了一个大号的赫尔辛基。然而瑞典王国的历史更加悠长，祖上阔过，两次世界大战也几乎没有波及瑞典领土，所以有众多流传至今的古迹。查了下资料才知道，我原先对于瑞典高校的认知存在一些偏差。各大榜单上瑞典的头牌都是一所坐落于城市西北角的医学院，其次是一所不在斯德哥尔摩反倒是紧挨着哥本哈根的学校Lund；我很早就知道的KTH排名上还不及Uppsala大学和Stockholm大学，但是在城市北边占了很大一块地，地铁站中唯一一个瑞典语的大学，指的就是KTH。</p>
+<p>斯德哥尔摩有一些微妙的不协调感。我在城市里穿梭了三天，发觉了些蛛丝马迹：虽然公路交通遵循右行规则，但是地铁却是左行的；虽然瑞典人的英文普遍非常好，但是街上的标识几乎看不见英文。</p>
+<p>绕着老城走了一圈，暗夜寒风，果然还是把我吹病了。疫情下的这个时间游客很少，但大多的纪念品商店、餐厅和酒吧依旧开着门。很遗憾没有时间去参观这数量众多的博物馆，但匆匆扫一眼便知这是我一定会专程再来旅游的地方。</p>
+<section id="nordita-winter-school" class="level3">
+<h3 class="anchored" data-anchor-id="nordita-winter-school">Nordita Winter School</h3>
+<p>讲座主办方Nordita坚持办了一个线下的讲座，我也没做多想跨过一湾海峡来到了瑞典。Nordita是一个理论物理研究所，由北欧国家共同资助。十几年前的时候Nordita还在哥本哈根，后来才搬到了斯德哥尔摩。这主要是个研究机构，只有很少的博士生，其余都是各个理论物理方向的博后和研究员。他们一直挂靠在Stockholm University的校园里，去年搬进了新的办公楼，占了整整两层，还有很多空阔的地方。玻璃隔间的办公室，宽敞的公共休息区，四处摆弄的拼图和小玩具，以及几乎每一面墙上都有的白板。这些白板可不是摆设，我目之所及上面都写满了公式推导，一看即知是真的在讨论理论问题的，而非敷衍忽悠大众的。如果说妙笔能够生花，那么现如今的数理研究工作就更应该像这样让人们能自由地探索思想。交流和碰撞，我很好奇有多少发现是在横的纸上做出的，又有多少是在竖的板上完成的。</p>
+<p>在由于疫情取消了去年的冬季讲座后，今年他们坚持办了一个线下的讲座，请到了来自CMU天文系的Tina教授来讲重力波，和来自MIT核工程系Nuno副教授来讲磁流体波动。Nuno说是来讲波动，讲着讲着决定把话题扯到不可压磁流体理论中的湍流和磁重联，虽不是我直接来的目的，但也是打开了一类研究的新窗口。</p>
+<p>每天午餐都在学校的餐厅吃自助，我感觉瑞典比芬兰懂美食，但是这各式混杂东西混搭，一度让我以为真是相当国际化的食物。 Nordita周三办了个特邀晚宴，是个很标准的西式晚餐，就在平日吃午餐的地方。学校新开不久的餐厅，Nordita身先士卒来包场，订了四桌二十人。前菜主菜甜品，意料之外的好吃，尤其那份甜点，是画龙点睛的一笔。每桌准备了一瓶白葡萄酒一瓶红葡萄酒，我们从七点一路吃到十点打洋，在几位东道主老学者的带领下几乎喝空了瓶。他们也是好久没有这样一群人坐下来畅饮聊天了，所以无论是所长、首席研究员Yxel，资深学者Dubra，还是Tina，比这帮前来的年轻学生们兴致更高。Nuno显然是最克制的那个人，比较安静，也没留到最后就先走了。学术界也有各式各样的人，Nuno可能更接近我原先想象的科学家的样子吧。</p>
+</section>
+<section id="中餐" class="level3">
+<h3 class="anchored" data-anchor-id="中餐">中餐</h3>
+<p>这里的中餐馆并没有我想象般多，选择余地跟北美大城市相比也少了个量级，但几天下来还是有些发现。除了周三的晚宴，其余每晚我都找了家中餐馆，借着公款吃喝的名头，一个人点两道菜。头天下午刚到，没吃午饭，在酒店附近瞅到一家亚洲馆子，我一开始以为是韩餐或是日料、结果是个东北大妈开的店——回头一看，店名是个“白马”的拼音。要了份炒面，好家伙，份量惊人，让我一度担心吃完晚饭是否都能省了。结果到了晚上还是坚持出去觅食，对比下就近选了附近居民区里的东北馆子。店名带“羊”，我想着定是主打羊肉，于是点了小葱拌豆腐和孜然羊肉。夫妻店加上女儿做些瑞典语翻译，聊了阵后才得知他们为了移民才举家出来，如今不过在瑞典待了三年，标准的新移民。瑞典的移民政策最近在收紧，但是相比其他国家依旧非常宽松，到了工作年限以后甚至连语言要求都没有。他们一家有亲戚在纽约，本来想着先去美国看看，结果办旅游签的时候直接被领馆以“有移民倾向”为由拒了。最终辗转来了瑞典，言语中仍透露出摆脱国内阶层固化的渴望和面对外国异类眼光的担忧。聊得虽开心，但这菜式出品一个比一个咸，结果老板娘跟我解释道瑞典人有时候吃这些个还要蘸酱油，我真是目瞪口呆——纯粹只是他们自己家口重罢了。吃罢小葱拌豆腐得到的经验，就是豆腐和葱为表，而里则是盐加味精。 第二个晚上的乡月餐厅正好在Stockholm University和酒店之间，傍晚结束讨论后就徒步走到了餐馆。一个不太常见的搭配蒜泥茄子，和一份别出心裁的将糖醋汁凝结成糖衣裹成的糖醋排骨，免费续的白饭，吃得有点撑；也亏我还能走回酒店。 第三个晚上在城市另一头的川菜小窝Little China，当之无愧本周中餐最佳。川北凉粉加牛肉面，非常地道，价格公允。与我年纪相近的夫妻俩在台前，两位身着统一厨师服的师傅在幕后，餐厅并不显眼，味道却着实令人惊喜。旁边两步路有一家华为的售后服务门店，想必他们也会时常光顾这里吧。 第五晚，在车站旁做完抗原检测，跨过桥向西来到香港餐厅。老板娘和服务员一看都是广东人，可菜单上却未必看得出来——也不知何时香港做起了北京烤鸭？通篇看下来并没有找到一眼能认出的广东料理，索性点了份拼盘咖喱饭，但也着实不便宜。老板娘想催命似的在我跟前晃来晃去，仿佛生怕我不点菜跑了一样。 第六晚，结束全部课程后来到老城区逛逛，在旅游经典附近找到一家号称从1968年开到现在的中餐Formosa。不查不知道，这个词来源于葡萄牙语，本意是“美丽”的意思，十六世纪葡萄牙人航海前往日本途中发现了台湾，船员惊呼“福尔摩沙”，于是大航海时代的欧洲习惯称呼台湾为Formosa。由此，这家店祖上肯定是台湾一代的，也难怪菜单里会出现温州拌面这道我在国内没去过温州就没听过的菜式。这拌面就是醋、蒜和面，一点都不好吃；毛家红烧肉做得倒是中规中矩，配的三份佐菜黑木耳、腌萝卜和花生米倒是十分出彩。</p>
+
+
+</section>
+</section>
+
+ ]]></description>
+  <category>travel</category>
+  <guid>https://henry2004y.github.io/posts/sweden/</guid>
+  <pubDate>Sun, 23 Jan 2022 00:00:00 GMT</pubDate>
+</item>
+</channel>
+</rss>
