@@ -40,8 +40,8 @@ format:
   \vspace{-0.17cm}
   \begin{multicols}{2}
     \begin{flushleft}Research Scientist\end{flushleft}
-    \begin{flushright}2023/10-now\end{flushright}\end
-  {multicols}
+    \begin{flushright}2023/10-now\end{flushright}
+  \end{multicols}
 \end{large}
 \vspace{-0.16cm}
 

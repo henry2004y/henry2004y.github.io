@@ -4,3 +4,8 @@ bibliography: references.bib
 nocite: |
   @*
 ---
+
+Full publication record is also available on [ORCID](https://orcid.org/0000-0003-4571-4501).
+
+::: {#refs}
+:::

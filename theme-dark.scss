@@ -1,8 +1,35 @@
 /*-- scss:defaults --*/
-// Base document colors
-$body-bg: #181818;
-$body-color: white;
-$link-color: #75AADB;
+
+// Colors
+$body-bg: #16181d;
+$body-color: #e5e7eb;
+$headings-color: #f3f4f6;
+$link-color: #75aadb;
+$navbar-bg: #1c1f26;
+$navbar-fg: #e5e7eb;
+$navbar-hl: #75aadb;
+$footer-bg: #1c1f26;
+$footer-fg: #9ca3af;
+$border-color: #2d333f;
 
 // Code blocks
-$code-block-bg-alpha: -.8;
+$code-block-bg-alpha: -0.8;
+
+// Typography (mixed CJK / English readability)
+$font-family-sans-serif: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+$font-family-monospace: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+$font-size-base: 1.02rem;
+$line-height-base: 1.75;
+
+/*-- scss:rules --*/
+
+:root {
+  --site-surface: #1c1f26;
+  --site-surface-alt: #21252e;
+  --site-surface-hover: #262b36;
+  --site-border: #2d333f;
+  --site-muted: #9ca3af;
+  --site-accent: #75aadb;
+  --site-accent-soft: rgba(117, 170, 219, 0.14);
+  --site-shadow: 0 2px 12px rgba(0, 0, 0, 0.28);
+}

@@ -4,21 +4,53 @@ project:
 website:
   title: "景田日志"
   site-url: https://henry2004y.github.io
-  description: "This is Hongyang Zhou's personal Blog."
+  description: "Hongyang Zhou's personal blog on space physics, scientific computing, Julia, and life."
+  search: true
   navbar:
+    pinned: true
     right:
-      - about.qmd
-      - link.qmd
-      - publication.qmd
-      - resume.qmd
+      - text: About
+        href: about.qmd
+      - text: Links
+        href: link.qmd
+      - text: Publications
+        href: publication.qmd
+      - text: Resume
+        href: resume.qmd
+      - icon: dribbble
+        text: Basketball
+        href: https://henry2004y.github.io/Basketball.jl/
       - icon: github
         href: https://github.com/henry2004y
+        aria-label: GitHub
+      - icon: rss
+        href: index.xml
+        aria-label: RSS Feed
+  page-footer:
+    border: true
+    left: "© Hongyang Zhou"
+    center:
+      - text: About
+        href: about.qmd
+      - text: Links
+        href: link.qmd
+      - text: Publications
+        href: publication.qmd
+      - text: Basketball
+        href: https://henry2004y.github.io/Basketball.jl/
+    right:
+      - icon: github
+        href: https://github.com/henry2004y
+        aria-label: GitHub
+      - icon: rss
+        href: index.xml
+        aria-label: RSS Feed
+
 format:
   html:
     theme:
-      light: spacelab
-      dark: [spacelab, theme-dark.scss]
+      light: [cosmo, theme-light.scss]
+      dark: [darkly, theme-dark.scss]
     css: styles.css
-
-
-
+    code-copy: true
+    smooth-scroll: true
