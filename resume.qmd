@@ -153,13 +153,11 @@ format:
 \begin{large}{\bf EXPERIENCE}
   \vspace{3pt}
   \hrule
-  \begin{multicols}{2}
-    \begin{flushleft}{\bf Planetary Magnetosphere Modeling}\end{flushleft}
-    \begin{flushright}2023/10-now\end{flushright}
-  \end{multicols}
-  \vspace{-0.17cm}
+  \begin{flushleft}
+    {\bf Planetary Magnetosphere Modeling}\hfill 2023/10-now
+  \end{flushleft}
 \end{large}
-\vspace{-0.1cm}
+\vspace{-0.3cm}
 * Simulating Earth and planetary magnetospheres with numerical models
 * Studying kinetic shock, turbulence, and cosmic ray transport
 * Developing high-performance plasma models
@@ -168,14 +166,10 @@ format:
 
 <!-- EXPERIENCE : 2ND BULLET -->
 \begin{large}
-  \begin{multicols}{2}
-    \begin{flushleft}{\bf Hybrid Vlasov Ultra-Low Frequency (ULF) Wave Simulations}\end{flushleft}
-    \begin{flushright}2020/11-2023/05\end{flushright}
-  \end{multicols}
-  \vspace{-0.17cm}
-  \begin{multicols}{2}
-    \begin{flushleft}\textit{Supervisor: Lucile Turc \& Minna Palmroth}\end{flushleft}
-  \end{multicols}
+  \begin{flushleft}
+    {\bf Hybrid Vlasov Ultra-Low Frequency (ULF) Wave Simulations}\hfill 2020/11-2023/05\\
+    \textit{Supervisor: Lucile Turc \& Minna Palmroth}
+  \end{flushleft}
 \end{large}
 \vspace{-0.3cm}
 * Developed time-varying boundary conditions in \href{https://www.helsinki.fi/en/researchgroups/vlasiator}{Vlasiator} and the postprocessing package \href{https://henry2004y.github.io/Vlasiator.jl/stable/}{Vlasiator.jl}
@@ -184,14 +178,10 @@ format:
 
 <!-- EXPERIENCE : 3RD BULLET -->
 \begin{large}
-  \begin{multicols}{2}
-    \begin{flushleft}{\bf \href{https://github.com/SWMFsoftware/SWMF}{SWMF} Model Development}\end{flushleft}
-    \begin{flushright}2015-2020\end{flushright}
-  \end{multicols}
-  \vspace{-0.17cm}
-  \begin{multicols}{2}
-    \begin{flushleft}\textit{Supervisor: G\'{a}bor T\'{o}th}\end{flushleft}
-  \end{multicols}
+  \begin{flushleft}
+    {\bf \href{https://github.com/SWMFsoftware/SWMF}{SWMF} Model Development}\hfill 2015-2020\\
+    \textit{Supervisor: G\'{a}bor T\'{o}th}
+  \end{flushleft}
 \end{large}
 \vspace{-0.3cm}
 * Developed new boundary setups and extended MPI-OpenMP parallel code capability for \href{https://github.com/SWMFsoftware/BATSRUS}{BATS-R-US}
@@ -202,16 +192,12 @@ format:
 
 <!-- EXPERIENCE : 4TH BULLET -->
 \begin{large}
-  \begin{multicols}{2}
-    \begin{flushleft}{\bf MHD-EPIC Simulation of Ganymede's Magnetosphere}\end{flushleft}
-    \begin{flushright}2016-2020\end{flushright}
-  \end{multicols}
-  \vspace{-0.17cm}
-  \begin{multicols}{2}
-    \begin{flushleft}\textit{Supervisor: G\'{a}bor T\'{o}th \& Xianzhe Jia}\end{flushleft}
-  \end{multicols}
+  \begin{flushleft}
+    {\bf MHD-EPIC Simulation of Ganymede's Magnetosphere}\hfill 2016-2020\\
+    \textit{Supervisor: G\'{a}bor T\'{o}th \& Xianzhe Jia}
+  \end{flushleft}
 \end{large}
-\vspace{-0.16cm}
+\vspace{-0.3cm}
 * Constructed a global magnetosphere model by coupling Hall MHD with Particle-In-Cell in generalized coordinates
 * Analyzed the magnetic reconnection processes at Ganymede
 
