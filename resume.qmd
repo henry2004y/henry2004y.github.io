@@ -157,7 +157,7 @@ format:
     {\bf Planetary Magnetosphere Modeling}\hfill 2023/10-now
   \end{flushleft}
 \end{large}
-\vspace{-0.3cm}
+\vspace{-0.1cm}
 * Simulating Earth and planetary magnetospheres with numerical models
 * Studying kinetic shock, turbulence, and cosmic ray transport
 * Developing high-performance plasma models
