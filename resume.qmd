@@ -282,6 +282,9 @@ format:
   \begin{flushleft}Energetic‐Ion Pitch Angle Distributions in the Magnetotail Plasma Sheet: Dependence on Energy, Location, and Plasma‐Sheet Dynamics\end{flushleft}
   \vspace{-0.2cm}
   \textit{Crimmins, Jack and Li, Xinmin and Dong, Chuanfei and Zhang, Chi and {\bf Zhou, Hongyang} and Wang, Liang and Gao, Jiawei},   Journal of Geophysical Research: Space Physics, 2026
+  \begin{flushleft}Physics‐Informed Neural Networks for Modeling the Martian Induced Magnetosphere\end{flushleft}
+  \vspace{-0.2cm}
+  \textit{Gao, Jiawei, and Dong, Chuanfei and Zhang, Chi, and Qin, Yilan and Shekarpaz, Simin and Li, Xinmin and Liang, Wang and {\bf Zhou, Hongyang} and Tadlock, Abigail},   Geophysical Research Letters, 2026
   \begin{flushleft}Simultaneous Mars-Orbit Observations Reveal Kelvin–Helmholtz–Instability–Driven Bulk Atmospheric Ion Escape\end{flushleft}
   \vspace{-0.2cm}
   \textit{Zhang, Chi and Dong, Chuanfei and Poh, Gangkai and Halekas, Jasper and Ma, Xuanye and Suranga, Ruhunusiri and Hanley, Kathleen G. and Shen, Han-Wen and {\bf Zhou, Hongyang} and Li, Xinmin and Wang, Liang and Gao, Jiawei and Curry, Shannon and Mazelle, Christian},   Science Advances, 2026
