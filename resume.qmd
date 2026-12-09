@@ -159,7 +159,7 @@ format:
   \end{multicols}
   \vspace{-0.17cm}
 \end{large}
-\vspace{-0.3cm}
+\vspace{-0.1cm}
 * Simulating Earth and planetary magnetospheres with numerical models
 * Studying kinetic shock, turbulence, and cosmic ray transport
 * Developing high-performance plasma models
@@ -193,6 +193,7 @@ format:
     \begin{flushleft}\textit{Supervisor: G\'{a}bor T\'{o}th}\end{flushleft}
   \end{multicols}
 \end{large}
+\vspace{-0.3cm}
 * Developed new boundary setups and extended MPI-OpenMP parallel code capability for \href{https://github.com/SWMFsoftware/BATSRUS}{BATS-R-US}
 * Developed an open-source package \href{https://henry2004y.github.io/Batsrus.jl/dev/}{Batsrus.jl} for efficient data processing, analysis and visualization
 * Initiated a GPU-portable magnetohydrodynamic (MHD) solver with OpenACC, OpenMP \& CUDA
