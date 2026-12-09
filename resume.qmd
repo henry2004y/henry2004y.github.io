@@ -158,13 +158,11 @@ format:
     \begin{flushright}2023/10-now\end{flushright}
   \end{multicols}
   \vspace{-0.17cm}
-  \begin{multicols}{2}
-    \begin{flushleft}\textit{Supervisor: Chuanfei Dong}\end{flushleft}
-  \end{multicols}
 \end{large}
 \vspace{-0.3cm}
-* Studying Earth and planetary magnetospheres with numerical simulations
-* Developing kinetic shock and foreshock models
+* Simulating Earth and planetary magnetospheres with numerical models
+* Studying kinetic shock, turbulence, and cosmic ray transport
+* Developing high-performance plasma models
 
 \vspace{7pt}
 
@@ -285,9 +283,21 @@ format:
 {\bf PUBLICATIONS}
   \vspace{3pt}
   \hrule
+  \begin{flushleft}An Adaptive Hybrid Particle-in-Cell Algorithm with Upwind Constrained Transport and Two-Way MHD Coupling\end{flushleft}
+  \vspace{-0.2cm}
+  \textit{{\bf Zhou, Hongyang} and Dong, Chuanfei and Chen, Yuxi and T\'{o}th, G\'{a}bor},   Journal of Computational Physics, 2026, submitted
+  \begin{flushleft}Automated Classification of Plasma Regions at Mars Using Machine Learning\end{flushleft}
+  \vspace{-0.2cm}
+  \textit{Qin, Yilan and Dong, Chuanfei and {\bf Zhou, Hongyang}$^{\ast}$ and Zhang, Chi and Xu, Kaichun and Gao, Jiawei and Shekarpaz, Simin and Li, Xinmin and Wang, Liang},   Journal of Geophysical Research: Machine Learning and Computation, 2026, in revision
   \begin{flushleft}Pitch-Angle-Dependent Cosmic-Ray Transport in Anisotropic Magnetohydrodynamic Turbulence\end{flushleft}
   \vspace{-0.2cm}
   \textit{{\bf Zhou, Hongyang} and Dong, Chuanfei and Xu, Siyao},   The Astrophysical Journal, 2026
+  \begin{flushleft}Energetic‐Ion Pitch Angle Distributions in the Magnetotail Plasma Sheet: Dependence on Energy, Location, and Plasma‐Sheet Dynamics\end{flushleft}
+  \vspace{-0.2cm}
+  \textit{Crimmins, Jack and Li, Xinmin and Dong, Chuanfei and Zhang, Chi and {\bf Zhou, Hongyang} and Wang, Liang and Gao, Jiawei},   Journal of Geophysical Research: Space Physics, 2026
+  \begin{flushleft}Simultaneous Mars-Orbit Observations Reveal Kelvin–Helmholtz–Instability–Driven Bulk Atmospheric Ion Escape\end{flushleft}
+  \vspace{-0.2cm}
+  \textit{Zhang, Chi and Dong, Chuanfei and Poh, Gangkai and Halekas, Jasper and Ma, Xuanye and Suranga, Ruhunusiri and Hanley, Kathleen G. and Shen, Han-Wen and {\bf Zhou, Hongyang} and Li, Xinmin and Wang, Liang and Gao, Jiawei and Curry, Shannon and Mazelle, Christian},   Science Advances, 2026
   \begin{flushleft}Cross-Scale Coupling in Earth's Dayside Magnetosphere 2D Semi-Implicit PIC Simulation: From Global Geometry to Multi-Scale Kinetic Dynamics\end{flushleft}
   \vspace{-0.2cm}
   \textit{{\bf Zhou, Hongyang} and Dong, Chuanfei and Chen, Yuxi and Zhang, Chi and Walsh, Brian M. and Zou, Ying and Li, Xinmin},   Journal of Geophysical Research: Space Physics, 2026
