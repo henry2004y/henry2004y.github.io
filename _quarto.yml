@@ -23,9 +23,6 @@ website:
       - icon: github
         href: https://github.com/henry2004y
         aria-label: GitHub
-      - icon: rss
-        href: index.xml
-        aria-label: RSS Feed
   page-footer:
     border: true
     left: "© Hongyang Zhou"
@@ -42,9 +39,6 @@ website:
       - icon: github
         href: https://github.com/henry2004y
         aria-label: GitHub
-      - icon: rss
-        href: index.xml
-        aria-label: RSS Feed
 
 format:
   html:
